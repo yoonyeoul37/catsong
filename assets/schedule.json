@@ -6542,7 +6542,7 @@
         "end": "23:00"
       },
       {
-        "title": "(재) 모닝브레이크",
+        "title": "다문화 히어로 한국 9단",
         "start": "23:00",
         "end": "00:00"
       }
@@ -6553,8 +6553,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선(재)",
         "start": "00:00",
-        "end": "00:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "00:40"
       },
       {
         "title": "영인스님의 천수경(재)",
@@ -6577,8 +6576,7 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
+        "end": "02:00"
       },
       {
         "title": "새벽 명상",
@@ -6595,8 +6593,7 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6613,8 +6610,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선",
         "start": "06:00",
-        "end": "06:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "06:40"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6635,8 +6631,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6652,8 +6647,7 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
+        "end": "11:00"
       },
       {
         "title": "무명을 밝히고",
@@ -6686,7 +6680,8 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "경제와 생활뉴스",
@@ -6696,7 +6691,8 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6724,14 +6720,12 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
+        "end": "23:55"
       },
       {
         "title": "5분 명상",
@@ -6743,8 +6737,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선(재)",
         "start": "00:00",
-        "end": "00:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "00:40"
       },
       {
         "title": "영인스님의 천수경(재)",
@@ -6767,8 +6760,7 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
+        "end": "02:00"
       },
       {
         "title": "새벽 명상",
@@ -6785,8 +6777,7 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6803,8 +6794,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선",
         "start": "06:00",
-        "end": "06:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "06:40"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6815,8 +6805,7 @@
       {
         "title": "대행스님의 행복한 삶을 위한 법문",
         "start": "07:00",
-        "end": "08:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/0adee3447a2d7d96a838.png"
+        "end": "08:00"
       },
       {
         "title": "세계는 한 가족",
@@ -6827,8 +6816,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6844,8 +6832,7 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
+        "end": "11:00"
       },
       {
         "title": "아름다운 초대",
@@ -6879,8 +6866,7 @@
       {
         "title": "현주스님의 AI 불고리즘 라디오",
         "start": "17:00",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1d97d257e290a2589b73.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6891,8 +6877,7 @@
       {
         "title": "배재수의 사람과 세상",
         "start": "18:20",
-        "end": "19:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ac8f576ec4dd22263446.jpg"
+        "end": "19:00"
       },
       {
         "title": "달빛, 뮤직 만다라",
@@ -6909,8 +6894,7 @@
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
+        "end": "23:55"
       },
       {
         "title": "5분 명상",
@@ -6934,8 +6918,7 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6952,8 +6935,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선",
         "start": "06:00",
-        "end": "06:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "06:40"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6976,8 +6958,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6993,8 +6974,7 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
+        "end": "11:00"
       },
       {
         "title": "아름다운 초대",
@@ -7034,8 +7014,7 @@
       {
         "title": "장병의 시간",
         "start": "17:30",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/25c79ee166aad47eeb6d.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -7046,8 +7025,7 @@
       {
         "title": "BBS 낭독살롱",
         "start": "18:20",
-        "end": "19:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/404063023455ba1cb1ce.jpg"
+        "end": "19:00"
       },
       {
         "title": "달빛, 뮤직 만다라",
@@ -7064,8 +7042,7 @@
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
+        "end": "23:55"
       },
       {
         "title": "5분 명상",
@@ -7077,8 +7054,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선(재)",
         "start": "00:00",
-        "end": "00:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "00:40"
       },
       {
         "title": "영인스님의 천수경(재)",
@@ -7101,8 +7077,7 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
+        "end": "02:00"
       },
       {
         "title": "새벽 명상",
@@ -7119,8 +7094,7 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -7137,8 +7111,7 @@
       {
         "title": "송담스님의 현대인을 위한 참선",
         "start": "06:00",
-        "end": "06:40",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ab133502fde151c39faa.png"
+        "end": "06:40"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -7159,8 +7132,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -7170,14 +7142,12 @@
       {
         "title": "원영스님의 마음 Talk",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/097011b4e4bef9f825b4.jpg"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
+        "end": "11:00"
       },
       {
         "title": "무명을 밝히고",
@@ -7210,7 +7180,8 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "경제와 생활뉴스",
@@ -7220,7 +7191,8 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -7248,14 +7220,12 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
+        "end": "23:55"
       },
       {
         "title": "5분 명상",
@@ -12831,7 +12801,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스투데이",
@@ -13018,7 +12988,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13042,7 +13012,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13225,7 +13195,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13264,7 +13234,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13447,7 +13417,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13476,7 +13446,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스투데이",
@@ -13663,7 +13633,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -13748,12 +13718,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이빛나는밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "아이돌 라디오",
@@ -13830,12 +13802,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이빛나는밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "스포왕 고영배",
@@ -13912,12 +13886,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이빛나는밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "스포왕 고영배",
@@ -13929,8 +13905,18 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "05:00",
+        "end": "01:00",
         "image": "https://img.imbc.com/adams/Program/202610/134369282644773640_Big_C.png"
+      },
+      {
+        "title": "아이돌 라디오 핫트랙",
+        "start": "01:00",
+        "end": "03:00"
+      },
+      {
+        "title": "음악의발견",
+        "start": "03:00",
+        "end": "05:00"
       },
       {
         "title": "여기는 MBC FM4U",
@@ -13984,15 +13970,17 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이빛나는밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "친한친구 이현입니다",
+        "title": "아이돌 라디오",
         "start": "22:00",
         "end": "00:00"
       }
@@ -14024,7 +14012,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -14148,9 +14136,10 @@
         "end": "19:10"
       },
       {
-        "title": "조승원의 뉴스하이킥 3,4부",
+        "title": "이정민의 뉴스하이킥 3,4부",
         "start": "19:10",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/202611/134398635022157637_Big_C.png"
       },
       {
         "title": "뉴스(20:00)",
@@ -14172,7 +14161,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14211,7 +14200,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -14328,7 +14317,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14367,7 +14356,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -14484,7 +14473,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14523,7 +14512,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -14647,9 +14636,10 @@
         "end": "19:10"
       },
       {
-        "title": "조승원의 뉴스하이킥 3,4부",
+        "title": "이정민의 뉴스하이킥 3,4부",
         "start": "19:10",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/202611/134398635022157637_Big_C.png"
       },
       {
         "title": "뉴스(20:00)",
@@ -14671,7 +14661,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14759,12 +14749,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "IDOL RADIO 시즌4",
@@ -14844,12 +14836,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "스포왕 고영배",
@@ -14929,12 +14923,14 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
         "title": "스포왕 고영배",
@@ -15014,18 +15010,20 @@
       {
         "title": "배철수의 음악캠프",
         "start": "18:00",
-        "end": "20:00"
+        "end": "20:00",
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
-        "end": "22:00"
+        "end": "22:00",
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -15055,7 +15053,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스 투데이",
@@ -15243,7 +15241,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -15282,7 +15280,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -15464,7 +15462,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -15503,7 +15501,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -15685,7 +15683,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -15724,7 +15722,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스 투데이",
@@ -15912,7 +15910,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스",
@@ -17197,7 +17195,7 @@
         "title": "손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -17346,7 +17344,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17385,7 +17383,7 @@
         "title": "손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -17535,7 +17533,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17574,7 +17572,7 @@
         "title": "손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -17724,7 +17722,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17763,7 +17761,7 @@
         "title": "손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -17843,7 +17841,7 @@
         "end": "14:20"
       },
       {
-        "title": "즐거운 오후2시",
+        "title": "즐거운 오후 2시",
         "start": "14:20",
         "end": "15:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17854,7 +17852,7 @@
         "end": "15:05"
       },
       {
-        "title": "즐거운 오후2시",
+        "title": "즐거운 오후 2시",
         "start": "15:05",
         "end": "16:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17912,7 +17910,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
+        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -18337,22 +18335,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -18404,22 +18402,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -18471,22 +18469,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -18538,22 +18536,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -19601,22 +19599,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -19673,22 +19671,22 @@
         "end": "18:00"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -19745,22 +19743,22 @@
         "end": "18:00"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -19818,22 +19816,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -20552,22 +20550,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -20620,22 +20618,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -20688,22 +20686,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -20756,22 +20754,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -21159,22 +21157,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -21226,22 +21224,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -21293,22 +21291,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -21360,22 +21358,22 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -21818,16 +21816,16 @@
         "image": "https://www.jmbc.co.kr/uploads/pgm/fm_24110101_top_m.jpg"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -21886,16 +21884,16 @@
         "image": "https://www.jmbc.co.kr/uploads/pgm/fm_24110101_top_m.jpg"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -21948,10 +21946,10 @@
         "image": "https://img.imbc.com/adams/Program/20261/134128309357060335_Big_C.png"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 음악캠프",
+        "title": "배철수의 음악캠프",
         "start": "18:00",
         "end": "19:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402177058939461_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20206/132369283803903446_Big_C.png"
       },
       {
         "title": "이유있는 클래식",
@@ -21960,16 +21958,16 @@
         "image": "https://www.jmbc.co.kr/uploads/pgm/fm_000003_top_m.jpg"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -22028,16 +22026,16 @@
         "image": "https://www.jmbc.co.kr/uploads/pgm/fm_24110101_top_m.jpg"
       },
       {
-        "title": "2026 패밀리데이 'Kings of Radio' - 별이 빛나는 밤에",
+        "title": "김이나의 별이 빛나는 밤에",
         "start": "20:00",
         "end": "22:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134402178617421047.jpg"
+        "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -23216,7 +23214,7 @@
         "end": "06:52"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 (재)",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23236,8 +23234,13 @@
         "end": "10:00"
       },
       {
-        "title": "BGM",
+        "title": "세상에 이런 JOB이",
         "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "title": "슬기로운AI라이프",
+        "start": "11:00",
         "end": "12:00"
       },
       {
@@ -23251,7 +23254,7 @@
         "end": "15:00"
       },
       {
-        "title": "타인의 취향 (재)",
+        "title": "타인의 취향",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23271,27 +23274,27 @@
         "end": "19:00"
       },
       {
-        "title": "왁자지껄0020 [서강대 서라운드]",
+        "title": "왁자지껄0020 [숙명여대 눈설미]",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "블록킹 (재)",
+        "title": "마음의 밑줄",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이대원의 마스스테이션 (재)",
+        "title": "이대원의 마스스테이션",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "한일뮤직다방",
+        "title": "BGM",
         "start": "22:00",
         "end": "23:00"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 [체셔의 밤 라디오]",
         "start": "23:00",
         "end": "00:00"
       }
@@ -23511,22 +23514,27 @@
         "end": "08:00"
       },
       {
-        "title": "모두꽃별",
+        "title": "펫케어라이프",
         "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "title": "935음악감상",
+        "start": "08:30",
         "end": "09:00"
       },
       {
-        "title": "천(人)천색 만(in)만색",
+        "title": "도란도란 마을이야기",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "제작자협의회기획방송",
+        "title": "132 라디오 / 거시기프로젝트 (재)",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "영화 vs 영화",
+        "title": "935음악감상",
         "start": "11:00",
         "end": "12:00"
       },
@@ -23541,18 +23549,23 @@
         "end": "14:00"
       },
       {
-        "title": "독립영화 붐은 온다",
+        "title": "우리의 이야기 / 청춘 기록 프로젝트",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "다양성을 말하다",
+        "title": "다정한 테라스",
         "start": "15:00",
         "end": "16:00"
       },
       {
-        "title": "전주 이야기, 바들 / 우뉴의 오늘은 어때요?",
+        "title": "우리동네 안테나",
         "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "title": "지구로운 채식생활",
+        "start": "16:30",
         "end": "17:00"
       },
       {
@@ -23561,28 +23574,23 @@
         "end": "18:00"
       },
       {
-        "title": "6시, 특별한 저녁",
+        "title": "소리 문화 콘텐츠 쇼 (재)",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "영월FM, 김수영의 재즈여행",
+        "title": "별이의 무중력 라디오",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "오늘 당신의 하루",
+        "title": "한밤의 음악제",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이다민의 낭독방, 베낭녀",
-        "start": "21:00",
-        "end": "21:30"
-      },
-      {
         "title": "935음악감상",
-        "start": "21:30",
+        "start": "21:00",
         "end": "06:00"
       }
     ]
@@ -23746,7 +23754,7 @@
     ],
     "weekday": [
       {
-        "title": "라디오 속 동행(재) · 갓난어른 · 구름처럼 강물처럼",
+        "title": "라디오 속 동행(재) · 내 멋대로 해라 · 고랑이랑",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23756,22 +23764,22 @@
         "end": "09:00"
       },
       {
-        "title": "뮤직 앤 컬처",
+        "title": "나의플레이 리스트",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "라디오의 재발견 · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견 · 환상서점",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "공동체 희망 릴레이 · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이 · 정인호담",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "라디오 속 동행 · 신박동화 · 우리의 이름은",
+        "title": "라디오 속 동행 · 브라보 마이 라이프",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23781,12 +23789,12 @@
         "end": "14:00"
       },
       {
-        "title": "국악이 흐르는 풍류 사랑방",
+        "title": "클레어의 클래식클라스",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "라디오의 재발견(재) · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견(재) · 환상서점",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23796,22 +23804,22 @@
         "end": "17:00"
       },
       {
-        "title": "최신가요",
+        "title": "재즈",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "공동체 희망 릴레이(재) · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이(재) · 정인호담",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "나도DJ · 뮤직 앤 컬처 (생)",
+        "title": "나도DJ · 나의 플레이 리스트",
         "start": "19:00",
         "end": "21:00"
       },
       {
-        "title": "이주노동자 방송 (중국)",
+        "title": "이주노동자 방송 (방글라데시)",
         "start": "21:00",
         "end": "23:00"
       }

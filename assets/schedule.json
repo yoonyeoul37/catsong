@@ -3118,7 +3118,7 @@
         "title": "ifm 영어뉴스",
         "start": "10:00",
         "end": "10:05",
-        "image": "https://www.ifm.kr/uploads/files/202601/05/8bf0d888ac5d14b26c4331b2197cb5a1.png"
+        "image": "https://www.ifm.kr/uploads/sch/202601/05/368b6cf530682fd261bf18787b3de30d.png"
       },
       {
         "title": "모닝테라스",
@@ -6351,14 +6351,12 @@
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6397,8 +6395,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6408,8 +6405,7 @@
       {
         "title": "거룩한 만남",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/3f1712f6eb08ff02f27c.png"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6420,8 +6416,7 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
+        "end": "12:00"
       },
       {
         "title": "정오종합뉴스",
@@ -6448,8 +6443,7 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
+        "end": "17:00"
       },
       {
         "title": "경제와 생활뉴스",
@@ -6459,8 +6453,7 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6482,19 +6475,18 @@
       {
         "title": "각밀스님의 염화미소",
         "start": "20:55",
-        "end": "21:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5f526ae1b32220f13646.jpg"
+        "end": "21:00"
       },
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -6542,14 +6534,12 @@
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6578,8 +6568,7 @@
       {
         "title": "대행스님의 행복한 삶을 위한 법문",
         "start": "07:00",
-        "end": "08:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/0adee3447a2d7d96a838.png"
+        "end": "08:00"
       },
       {
         "title": "세계는 한 가족",
@@ -6590,8 +6579,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6601,8 +6589,7 @@
       {
         "title": "다시 듣고 싶은 명법문",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/2800d02b962232f785cd.png"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6613,8 +6600,7 @@
       {
         "title": "아름다운 초대",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/48979fe29732e192a568.png"
+        "end": "12:00"
       },
       {
         "title": "이효주의 싱싱라디오",
@@ -6666,13 +6652,13 @@
       {
         "title": "세계음악여행",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/a8258a732ae75a3ea90b.png"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -6690,14 +6676,12 @@
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6732,14 +6716,12 @@
       {
         "title": "인생은 아름다워",
         "start": "08:00",
-        "end": "09:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/a2bf06be350d7804ce51.png"
+        "end": "09:00"
       },
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6761,8 +6743,7 @@
       {
         "title": "아름다운 초대",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/48979fe29732e192a568.png"
+        "end": "12:00"
       },
       {
         "title": "이효주의 싱싱라디오",
@@ -6790,8 +6771,7 @@
       {
         "title": "룸비니 동산",
         "start": "17:00",
-        "end": "17:30",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/41035f4215d7f9bebfab.jpg"
+        "end": "17:30"
       },
       {
         "title": "장병의 시간",
@@ -6820,13 +6800,13 @@
       {
         "title": "세계음악여행",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/a8258a732ae75a3ea90b.png"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -6874,14 +6854,12 @@
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
+        "end": "05:25"
       },
       {
         "title": "경전공부",
@@ -6920,8 +6898,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6931,8 +6908,7 @@
       {
         "title": "원영스님의 마음 Talk",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/097011b4e4bef9f825b4.jpg"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6943,8 +6919,7 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
+        "end": "12:00"
       },
       {
         "title": "정오종합뉴스",
@@ -6971,8 +6946,7 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
+        "end": "17:00"
       },
       {
         "title": "경제와 생활뉴스",
@@ -6982,8 +6956,7 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -7005,19 +6978,18 @@
       {
         "title": "각밀스님의 염화미소",
         "start": "20:55",
-        "end": "21:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5f526ae1b32220f13646.jpg"
+        "end": "21:00"
       },
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -7605,7 +7577,7 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/HHq1784849801840.jpg"
       },
       {
-        "title": "오디오 드라마 <산타들> 2화",
+        "title": "오디오 드라마 <산타들> 3화",
         "start": "12:15",
         "end": "12:30",
         "image": "https://img.cpbc.co.kr/cpbc_cms/2026/12/10/auM1796886116516-1280-720.jpg"
@@ -12502,7 +12474,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스투데이",
@@ -12689,7 +12661,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -12713,7 +12685,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -12896,7 +12868,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -12935,7 +12907,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -13118,7 +13090,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -13147,7 +13119,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스투데이",
@@ -13334,7 +13306,7 @@
         "title": "박정호의 손에잡히는경제 플러스 1,2부",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -13604,12 +13576,6 @@
     ],
     "weekday": [
       {
-        "title": "FM영화음악 김세윤입니다",
-        "start": "00:00",
-        "end": "05:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
-      },
-      {
         "title": "여기는 MBC FM4U",
         "start": "05:00",
         "end": "05:05"
@@ -13673,7 +13639,7 @@
       {
         "title": "친한친구 이현입니다",
         "start": "22:00",
-        "end": "00:00"
+        "end": "05:00"
       }
     ]
   },
@@ -13703,7 +13669,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -13857,7 +13823,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -13896,7 +13862,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -14013,7 +13979,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14052,7 +14018,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -14169,7 +14135,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14208,7 +14174,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -14357,7 +14323,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -14749,7 +14715,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스 투데이",
@@ -14937,7 +14903,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -14976,7 +14942,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -15158,7 +15124,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -15197,7 +15163,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -15379,7 +15345,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -15418,7 +15384,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스 투데이",
@@ -15606,7 +15572,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스",
@@ -15829,7 +15795,7 @@
         "title": "박정호의 손에 잡히는 경제플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -16014,10 +15980,9 @@
         "end": "19:10"
       },
       {
-        "title": "이정민의 뉴스하이킥",
+        "title": "김치형의 뉴스하이킥",
         "start": "19:10",
-        "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134398635022157637_Big_C.png"
+        "end": "20:00"
       },
       {
         "title": "뉴스(20:00)",
@@ -16050,7 +16015,7 @@
         "title": "박정호의 손에 잡히는 경제플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -16235,10 +16200,9 @@
         "end": "19:10"
       },
       {
-        "title": "이정민의 뉴스하이킥",
+        "title": "김치형의 뉴스하이킥",
         "start": "19:10",
-        "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134398635022157637_Big_C.png"
+        "end": "20:00"
       },
       {
         "title": "뉴스(20:00)",
@@ -16271,7 +16235,7 @@
         "title": "박정호의 손에 잡히는 경제플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -16492,7 +16456,7 @@
         "title": "박정호의 손에 잡히는 경제플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -16884,7 +16848,7 @@
         "title": "손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -17038,7 +17002,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17077,7 +17041,7 @@
         "title": "손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -17227,7 +17191,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17266,7 +17230,7 @@
         "title": "손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(06:00)",
@@ -17416,7 +17380,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -17455,7 +17419,7 @@
         "title": "손에 잡히는 경제 플러스(재)",
         "start": "05:05",
         "end": "06:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(뉴스투데이)",
@@ -17535,7 +17499,7 @@
         "end": "14:20"
       },
       {
-        "title": "즐거운 오후2시",
+        "title": "즐거운 오후 2시",
         "start": "14:20",
         "end": "15:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17574,7 +17538,7 @@
         "image": "https://img.imbc.com/adams/Program/20174/131358464227896486_Big_C.png"
       },
       {
-        "title": "뉴스(18:00)",
+        "title": "커스텀 프로그램",
         "start": "18:00",
         "end": "18:05"
       },
@@ -17604,7 +17568,7 @@
         "title": "박정호의 손에 잡히는 경제 플러스",
         "start": "22:05",
         "end": "23:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
         "title": "뉴스(23:00)",
@@ -22908,7 +22872,7 @@
         "end": "06:52"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 (재)",
         "start": "07:00",
         "end": "08:00"
       },
@@ -22928,8 +22892,13 @@
         "end": "10:00"
       },
       {
-        "title": "BGM",
+        "title": "[특집]밤섬, 마포를 품다",
         "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "title": "건강브런치",
+        "start": "11:00",
         "end": "12:00"
       },
       {
@@ -22943,7 +22912,7 @@
         "end": "15:00"
       },
       {
-        "title": "타인의 취향 (재)",
+        "title": "BGM",
         "start": "15:00",
         "end": "16:00"
       },
@@ -22953,7 +22922,7 @@
         "end": "17:00"
       },
       {
-        "title": "BGM",
+        "title": "3인3색 뻔뻔보라",
         "start": "17:00",
         "end": "18:00"
       },
@@ -22963,27 +22932,27 @@
         "end": "19:00"
       },
       {
-        "title": "왁자지껄0020 [서강대 서라운드]",
+        "title": "BGM",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "블록킹 (재)",
+        "title": "마음의 밑줄 (재)",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이대원의 마스스테이션 (재)",
+        "title": "BGM",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "한일뮤직다방",
+        "title": "L양장점",
         "start": "22:00",
         "end": "23:00"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 [바람종의 바람그리기]",
         "start": "23:00",
         "end": "00:00"
       }
@@ -23203,27 +23172,27 @@
         "end": "08:00"
       },
       {
-        "title": "모두꽃별",
+        "title": "132 라디오 / 거시기프로젝트",
         "start": "08:00",
         "end": "09:00"
       },
       {
-        "title": "천(人)천색 만(in)만색",
+        "title": "한중동행라디오 / 전북까바얀 라디오",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "제작자협의회기획방송",
+        "title": "스포츠 전북 (재)",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "영화 vs 영화",
+        "title": "라디오 책갈피 (재)",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "오늘은 놀자 (재)",
+        "title": "오늘은 놀자",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23233,42 +23202,42 @@
         "end": "14:00"
       },
       {
-        "title": "독립영화 붐은 온다",
+        "title": "DSB메아리",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "다양성을 말하다",
+        "title": "유일한 마감 작전! / 평생학습 라디오플러스",
         "start": "15:00",
         "end": "16:00"
       },
       {
-        "title": "전주 이야기, 바들 / 우뉴의 오늘은 어때요?",
+        "title": "우리동네 안테나",
         "start": "16:00",
         "end": "17:00"
       },
       {
-        "title": "스포츠 전북 (재)",
+        "title": "제작자협의회 기획방송 (재)",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "6시, 특별한 저녁",
+        "title": "뿌디의 추억의 팝스",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "영월FM, 김수영의 재즈여행",
+        "title": "파일럿 방송",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "오늘 당신의 하루",
+        "title": "열린라디오",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이다민의 낭독방, 베낭녀",
+        "title": "월간 오디오 드라마 '달의 조각'",
         "start": "21:00",
         "end": "21:30"
       },
@@ -23438,7 +23407,7 @@
     ],
     "weekday": [
       {
-        "title": "라디오 속 동행(재) · 갓난어른 · 구름처럼 강물처럼",
+        "title": "라디오 속 동행(재) · 신박동화 · 우리의 이름은",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23448,22 +23417,22 @@
         "end": "09:00"
       },
       {
-        "title": "뮤직 앤 컬처",
+        "title": "클래식",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "라디오의 재발견 · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견 · 나는 행복합니다 · 전규원의 행복한 라디오",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "공동체 희망 릴레이 · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이 · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "라디오 속 동행 · 신박동화 · 우리의 이름은",
+        "title": "라디오 속 동행 · 내 멋대로 해라 · 고랑이랑",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23473,12 +23442,12 @@
         "end": "14:00"
       },
       {
-        "title": "국악이 흐르는 풍류 사랑방",
+        "title": "R&B SOUL",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "라디오의 재발견(재) · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견(재) · 나는 행복합니다 · 전규원의 행복한 라디오",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23488,22 +23457,22 @@
         "end": "17:00"
       },
       {
-        "title": "최신가요",
+        "title": "월드",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "공동체 희망 릴레이(재) · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이(재) · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "나도DJ · 뮤직 앤 컬처 (생)",
+        "title": "나도DJ · 클래식",
         "start": "19:00",
         "end": "21:00"
       },
       {
-        "title": "이주노동자 방송 (중국)",
+        "title": "이주노동자 방송 (인도네시아)",
         "start": "21:00",
         "end": "23:00"
       }

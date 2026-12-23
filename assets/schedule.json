@@ -3118,7 +3118,7 @@
         "title": "ifm 영어뉴스",
         "start": "10:00",
         "end": "10:05",
-        "image": "https://www.ifm.kr/uploads/sch/202601/05/368b6cf530682fd261bf18787b3de30d.png"
+        "image": "https://www.ifm.kr/uploads/files/202601/05/8bf0d888ac5d14b26c4331b2197cb5a1.png"
       },
       {
         "title": "모닝테라스",
@@ -5769,6 +5769,12 @@
         "image": "https://www.igbf.kr/DataFiles/Radio/PROG/pr_cc_1500.jpg"
       },
       {
+        "title": "최혜진의 판소리사랑 [대전]",
+        "start": "18:00",
+        "end": "20:00",
+        "image": "https://www.igbf.kr/DataFiles/Radio/PROG/c_cc_1500.jpg"
+      },
+      {
         "title": "FM국악당 [대전]",
         "start": "20:00",
         "end": "21:00",
@@ -6321,12 +6327,14 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
         "start": "01:00",
-        "end": "01:25"
+        "end": "01:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6360,7 +6368,8 @@
       {
         "title": "경전공부",
         "start": "05:25",
-        "end": "05:50"
+        "end": "05:50",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "불교의 숨결",
@@ -6392,7 +6401,8 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55"
+        "end": "09:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
       },
       {
         "title": "5분 명상",
@@ -6402,7 +6412,8 @@
       {
         "title": "거룩한 만남",
         "start": "10:00",
-        "end": "10:55"
+        "end": "10:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/3f1712f6eb08ff02f27c.png"
       },
       {
         "title": "신행 365일",
@@ -6412,8 +6423,7 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
+        "end": "12:00"
       },
       {
         "title": "정오종합뉴스",
@@ -6429,8 +6439,7 @@
       {
         "title": "송봉주의 음악 두시",
         "start": "14:00",
-        "end": "15:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/448a368bb4713986d52d.jpg"
+        "end": "15:55"
       },
       {
         "title": "5분 명상",
@@ -6468,7 +6477,8 @@
       {
         "title": "별빛 아름다운 저녁, 주석입니다",
         "start": "19:00",
-        "end": "20:55"
+        "end": "20:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5e83e5d261ec1fa21e43.jpg"
       },
       {
         "title": "각밀스님의 염화미소",
@@ -6503,12 +6513,14 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
         "start": "01:00",
-        "end": "01:25"
+        "end": "01:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6542,7 +6554,8 @@
       {
         "title": "경전공부",
         "start": "05:25",
-        "end": "05:50"
+        "end": "05:50",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "불교의 숨결",
@@ -6575,7 +6588,8 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55"
+        "end": "09:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
       },
       {
         "title": "5분 명상",
@@ -6585,7 +6599,8 @@
       {
         "title": "다시 듣고 싶은 명법문",
         "start": "10:00",
-        "end": "10:55"
+        "end": "10:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/2800d02b962232f785cd.png"
       },
       {
         "title": "신행 365일",
@@ -6623,7 +6638,8 @@
       {
         "title": "현주스님의 AI 불고리즘 라디오",
         "start": "17:00",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1d97d257e290a2589b73.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6681,7 +6697,8 @@
       {
         "title": "경전공부",
         "start": "05:25",
-        "end": "05:50"
+        "end": "05:50",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "불교의 숨결",
@@ -6715,7 +6732,8 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55"
+        "end": "09:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
       },
       {
         "title": "5분 명상",
@@ -6764,13 +6782,13 @@
       {
         "title": "룸비니 동산",
         "start": "17:00",
-        "end": "17:30"
+        "end": "17:30",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/41035f4215d7f9bebfab.jpg"
       },
       {
         "title": "장병의 시간",
         "start": "17:30",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/25c79ee166aad47eeb6d.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6781,7 +6799,8 @@
       {
         "title": "BBS 낭독살롱",
         "start": "18:20",
-        "end": "19:00"
+        "end": "19:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/404063023455ba1cb1ce.jpg"
       },
       {
         "title": "달빛, 뮤직 만다라",
@@ -6816,12 +6835,14 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
         "start": "01:00",
-        "end": "01:25"
+        "end": "01:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "우리들의 아침, 운성입니다",
@@ -6855,7 +6876,8 @@
       {
         "title": "경전공부",
         "start": "05:25",
-        "end": "05:50"
+        "end": "05:50",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/b24f68fc6a61e94052e4.png"
       },
       {
         "title": "불교의 숨결",
@@ -6887,7 +6909,8 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55"
+        "end": "09:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
       },
       {
         "title": "5분 명상",
@@ -6897,8 +6920,7 @@
       {
         "title": "원영스님의 마음 Talk",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/097011b4e4bef9f825b4.jpg"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6908,8 +6930,7 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
+        "end": "12:00"
       },
       {
         "title": "정오종합뉴스",
@@ -6925,8 +6946,7 @@
       {
         "title": "송봉주의 음악 두시",
         "start": "14:00",
-        "end": "15:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/448a368bb4713986d52d.jpg"
+        "end": "15:55"
       },
       {
         "title": "5분 명상",
@@ -6964,7 +6984,8 @@
       {
         "title": "별빛 아름다운 저녁, 주석입니다",
         "start": "19:00",
-        "end": "20:55"
+        "end": "20:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5e83e5d261ec1fa21e43.jpg"
       },
       {
         "title": "각밀스님의 염화미소",
@@ -7593,13 +7614,13 @@
         "image": "https://img.cpbc.co.kr/cpbc_cms/2026/04/24/N6F1777029215764-1280-720.jpg"
       },
       {
-        "title": "음악이 있는 저녁풍경 김형중입니다 1부",
+        "title": "성탄특집 음악이 있는 저녁풍경 김형중입니다 <Happy 크리스마스 to You> 1부",
         "start": "19:00",
         "end": "20:00",
         "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/29/Uog1730160581015-1280-720.jpg"
       },
       {
-        "title": "음악이 있는 저녁풍경 김형중입니다 2부",
+        "title": "성탄특집 음악이 있는 저녁풍경 김형중입니다 <Happy 크리스마스 to You> 2부",
         "start": "20:00",
         "end": "21:00",
         "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/29/Uog1730160581015-1280-720.jpg"
@@ -7629,16 +7650,10 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/S9l1784849297482.jpg"
       },
       {
-        "title": "기도의 오솔길 전영금 수녀입니다(재)",
+        "title": "[특별중계] 주님성탄대축일 밤미사",
         "start": "23:00",
-        "end": "23:50",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/27/7yh1730003113408-1280-720.jpg"
-      },
-      {
-        "title": "오늘의 강론(삼)",
-        "start": "23:50",
-        "end": "00:00",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2022/11/16/N8W1668579687696-1280-720.jpg"
+        "end": "01:00",
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/11/cMZ1796976312285.jpg"
       }
     ]
   },
@@ -12450,8 +12465,7 @@
       {
         "title": "아침 & 뉴스 , 류수민입니다 1,2 부",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -13121,8 +13135,7 @@
       {
         "title": "아침 & 뉴스 , 류수민입니다 1,2 부",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -13569,6 +13582,22 @@
     ],
     "weekday": [
       {
+        "title": "FM영화음악 김세윤입니다",
+        "start": "00:00",
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
+      },
+      {
+        "title": "아이돌 라디오 핫트랙",
+        "start": "01:00",
+        "end": "03:00"
+      },
+      {
+        "title": "음악의발견",
+        "start": "03:00",
+        "end": "05:00"
+      },
+      {
         "title": "여기는 MBC FM4U",
         "start": "05:00",
         "end": "05:05"
@@ -13630,9 +13659,9 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "친한친구 이현입니다",
+        "title": "아이돌 라디오",
         "start": "22:00",
-        "end": "05:00"
+        "end": "00:00"
       }
     ]
   },
@@ -13672,8 +13701,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -14177,8 +14205,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -14675,10 +14702,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -14718,8 +14745,7 @@
       {
         "title": "아침&뉴스 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -15387,8 +15413,7 @@
       {
         "title": "아침&뉴스 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -16855,8 +16880,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:05",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -17421,8 +17445,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -17502,7 +17525,7 @@
         "end": "15:05"
       },
       {
-        "title": "즐거운 오후2시",
+        "title": "즐거운 오후 2시",
         "start": "15:05",
         "end": "16:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17530,7 +17553,7 @@
         "image": "https://img.imbc.com/adams/Program/20174/131358464227896486_Big_C.png"
       },
       {
-        "title": "커스텀 프로그램",
+        "title": "뉴스(18:00)",
         "start": "18:00",
         "end": "18:05"
       },
@@ -17582,12 +17605,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -17671,12 +17688,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -17768,12 +17779,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -17851,12 +17856,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -17997,10 +17996,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -18064,10 +18063,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -18131,10 +18130,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -18198,10 +18197,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -18212,12 +18211,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -18300,12 +18293,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -18380,12 +18367,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -18458,12 +18439,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -18548,12 +18523,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "FM 아침의 행진",
         "start": "07:00",
         "end": "08:30"
@@ -18627,12 +18596,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -18709,12 +18672,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -18787,12 +18744,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "FM 아침의 행진",
@@ -18870,12 +18821,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -18956,12 +18901,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19036,12 +18975,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19114,12 +19047,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -19261,10 +19188,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -19333,10 +19260,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -19405,10 +19332,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -19478,10 +19405,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -19492,12 +19419,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -19579,12 +19500,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19658,12 +19573,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19735,12 +19644,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -19824,12 +19727,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19910,12 +19807,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -19990,12 +19881,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -20068,12 +19953,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -20212,10 +20091,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -20280,10 +20159,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -20348,10 +20227,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -20416,10 +20295,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -20430,12 +20309,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -20518,12 +20391,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -20598,12 +20465,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -20676,12 +20537,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -20819,10 +20674,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -20886,10 +20741,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -20953,10 +20808,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -21020,10 +20875,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -21034,12 +20889,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -21140,12 +20989,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -21226,12 +21069,6 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
-      },
-      {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
@@ -21310,12 +21147,6 @@
         "start": "05:05",
         "end": "06:00",
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
-      },
-      {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
@@ -21472,10 +21303,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "saturday": [
@@ -21540,10 +21371,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "sunday": [
@@ -21614,10 +21445,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ],
     "weekday": [
@@ -21682,10 +21513,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/20268/134323695629205579_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134279476402602145.jpg"
       }
     ]
   },
@@ -22882,12 +22713,12 @@
         "end": "10:00"
       },
       {
-        "title": "[특집]밤섬, 마포를 품다",
+        "title": "세상에 이런 JOB이",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "건강브런치",
+        "title": "슬기로운AI라이프",
         "start": "11:00",
         "end": "12:00"
       },
@@ -22902,7 +22733,7 @@
         "end": "15:00"
       },
       {
-        "title": "BGM",
+        "title": "타인의 취향",
         "start": "15:00",
         "end": "16:00"
       },
@@ -22912,7 +22743,7 @@
         "end": "17:00"
       },
       {
-        "title": "3인3색 뻔뻔보라",
+        "title": "BGM",
         "start": "17:00",
         "end": "18:00"
       },
@@ -22922,27 +22753,27 @@
         "end": "19:00"
       },
       {
-        "title": "BGM",
+        "title": "왁자지껄0020 [숙명여대 눈설미]",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "마음의 밑줄 (재)",
+        "title": "마음의 밑줄",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "BGM",
+        "title": "이대원의 마스스테이션",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "L양장점",
+        "title": "BGM",
         "start": "22:00",
         "end": "23:00"
       },
       {
-        "title": "뮤직홈 [바람종의 바람그리기]",
+        "title": "뮤직홈 [체셔의 밤 라디오]",
         "start": "23:00",
         "end": "00:00"
       }
@@ -23162,27 +22993,32 @@
         "end": "08:00"
       },
       {
-        "title": "132 라디오 / 거시기프로젝트",
+        "title": "펫케어라이프",
         "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "title": "935음악감상",
+        "start": "08:30",
         "end": "09:00"
       },
       {
-        "title": "한중동행라디오 / 전북까바얀 라디오",
+        "title": "도란도란 마을이야기",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "스포츠 전북 (재)",
+        "title": "132 라디오 / 거시기프로젝트 (재)",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "라디오 책갈피 (재)",
+        "title": "935음악감상",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "오늘은 놀자",
+        "title": "오늘은 놀자 (재)",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23192,48 +23028,48 @@
         "end": "14:00"
       },
       {
-        "title": "DSB메아리",
+        "title": "우리의 이야기 / 청춘 기록 프로젝트",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "유일한 마감 작전! / 평생학습 라디오플러스",
+        "title": "다정한 테라스",
         "start": "15:00",
         "end": "16:00"
       },
       {
         "title": "우리동네 안테나",
         "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "title": "지구로운 채식생활",
+        "start": "16:30",
         "end": "17:00"
       },
       {
-        "title": "제작자협의회 기획방송 (재)",
+        "title": "스포츠 전북 (재)",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "뿌디의 추억의 팝스",
+        "title": "소리 문화 콘텐츠 쇼 (재)",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "파일럿 방송",
+        "title": "별이의 무중력 라디오",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "열린라디오",
+        "title": "한밤의 음악제",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "월간 오디오 드라마 '달의 조각'",
-        "start": "21:00",
-        "end": "21:30"
-      },
-      {
         "title": "935음악감상",
-        "start": "21:30",
+        "start": "21:00",
         "end": "06:00"
       }
     ]
@@ -23397,7 +23233,7 @@
     ],
     "weekday": [
       {
-        "title": "라디오 속 동행(재) · 신박동화 · 우리의 이름은",
+        "title": "라디오 속 동행(재) · 내 멋대로 해라 · 고랑이랑",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23407,22 +23243,22 @@
         "end": "09:00"
       },
       {
-        "title": "클래식",
+        "title": "나의플레이 리스트",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "라디오의 재발견 · 나는 행복합니다 · 전규원의 행복한 라디오",
+        "title": "라디오의 재발견 · 환상서점",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "공동체 희망 릴레이 · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
+        "title": "공동체 희망 릴레이 · 정인호담",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "라디오 속 동행 · 내 멋대로 해라 · 고랑이랑",
+        "title": "라디오 속 동행 · 브라보 마이 라이프",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23432,12 +23268,12 @@
         "end": "14:00"
       },
       {
-        "title": "R&B SOUL",
+        "title": "클레어의 클래식클라스",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "라디오의 재발견(재) · 나는 행복합니다 · 전규원의 행복한 라디오",
+        "title": "라디오의 재발견(재) · 환상서점",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23447,22 +23283,22 @@
         "end": "17:00"
       },
       {
-        "title": "월드",
+        "title": "재즈",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "공동체 희망 릴레이(재) · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
+        "title": "공동체 희망 릴레이(재) · 정인호담",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "나도DJ · 클래식",
+        "title": "나도DJ · 나의 플레이 리스트",
         "start": "19:00",
         "end": "21:00"
       },
       {
-        "title": "이주노동자 방송 (인도네시아)",
+        "title": "이주노동자 방송 (방글라데시)",
         "start": "21:00",
         "end": "23:00"
       }

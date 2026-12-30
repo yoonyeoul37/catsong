@@ -3139,7 +3139,7 @@
         "title": "ifm 영어뉴스",
         "start": "10:00",
         "end": "10:05",
-        "image": "https://www.ifm.kr/uploads/files/202601/05/8bf0d888ac5d14b26c4331b2197cb5a1.png"
+        "image": "https://www.ifm.kr/uploads/sch/202601/05/368b6cf530682fd261bf18787b3de30d.png"
       },
       {
         "title": "모닝테라스",
@@ -6532,19 +6532,18 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
         "start": "04:00",
-        "end": "04:30",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ba3898ee397540178720.png"
+        "end": "04:30"
       },
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
@@ -6588,8 +6587,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6599,8 +6597,7 @@
       {
         "title": "거룩한 만남",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/3f1712f6eb08ff02f27c.png"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6610,7 +6607,8 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00"
+        "end": "12:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
       },
       {
         "title": "정오종합뉴스",
@@ -6637,7 +6635,8 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "경제와 생활뉴스",
@@ -6647,13 +6646,13 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
         "start": "18:00",
-        "end": "18:20",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1500258c1675475cb5a6.png"
+        "end": "18:20"
       },
       {
         "title": "뉴스의 정석",
@@ -6663,8 +6662,7 @@
       {
         "title": "별빛 아름다운 저녁, 주석입니다",
         "start": "19:00",
-        "end": "20:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5e83e5d261ec1fa21e43.jpg"
+        "end": "20:55"
       },
       {
         "title": "각밀스님의 염화미소",
@@ -6674,13 +6672,13 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -6716,19 +6714,18 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
         "start": "04:00",
-        "end": "04:30",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ba3898ee397540178720.png"
+        "end": "04:30"
       },
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
@@ -6767,14 +6764,12 @@
       {
         "title": "세계는 한 가족",
         "start": "08:00",
-        "end": "09:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/7eec1f528cd722c51e81.png"
+        "end": "09:00"
       },
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6784,8 +6779,7 @@
       {
         "title": "다시 듣고 싶은 명법문",
         "start": "10:00",
-        "end": "10:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/2800d02b962232f785cd.png"
+        "end": "10:55"
       },
       {
         "title": "신행 365일",
@@ -6795,8 +6789,7 @@
       {
         "title": "아름다운 초대",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/48979fe29732e192a568.png"
+        "end": "12:00"
       },
       {
         "title": "이효주의 싱싱라디오",
@@ -6818,19 +6811,18 @@
       {
         "title": "인연 IN 가요",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4da8f2b7352cfdad3d1f.jpg"
       },
       {
         "title": "현주스님의 AI 불고리즘 라디오",
         "start": "17:00",
-        "end": "18:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1d97d257e290a2589b73.jpg"
+        "end": "18:00"
       },
       {
         "title": "운문사 우리말 저녁예불",
         "start": "18:00",
-        "end": "18:20",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1500258c1675475cb5a6.png"
+        "end": "18:20"
       },
       {
         "title": "배재수의 사람과 세상",
@@ -6841,7 +6833,8 @@
       {
         "title": "달빛, 뮤직 만다라",
         "start": "19:00",
-        "end": "21:00"
+        "end": "21:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/bd2873c7e3491a7f397a.jpg"
       },
       {
         "title": "세계음악여행",
@@ -6851,7 +6844,8 @@
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -6863,14 +6857,12 @@
       {
         "title": "새벽 명상",
         "start": "04:00",
-        "end": "04:30",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ba3898ee397540178720.png"
+        "end": "04:30"
       },
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
@@ -6916,8 +6908,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -6938,8 +6929,7 @@
       {
         "title": "아름다운 초대",
         "start": "11:00",
-        "end": "12:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/48979fe29732e192a568.png"
+        "end": "12:00"
       },
       {
         "title": "이효주의 싱싱라디오",
@@ -6961,7 +6951,8 @@
       {
         "title": "인연 IN 가요",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4da8f2b7352cfdad3d1f.jpg"
       },
       {
         "title": "룸비니 동산",
@@ -6977,8 +6968,7 @@
       {
         "title": "운문사 우리말 저녁예불",
         "start": "18:00",
-        "end": "18:20",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1500258c1675475cb5a6.png"
+        "end": "18:20"
       },
       {
         "title": "BBS 낭독살롱",
@@ -6989,7 +6979,8 @@
       {
         "title": "달빛, 뮤직 만다라",
         "start": "19:00",
-        "end": "21:00"
+        "end": "21:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/bd2873c7e3491a7f397a.jpg"
       },
       {
         "title": "세계음악여행",
@@ -6999,7 +6990,8 @@
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -7035,19 +7027,18 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
         "start": "04:00",
-        "end": "04:30",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ba3898ee397540178720.png"
+        "end": "04:30"
       },
       {
         "title": "행복을 찾는 108배",
         "start": "04:30",
-        "end": "05:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d3e9de787d79d4476a9f.jpg"
+        "end": "05:00"
       },
       {
         "title": "아침 예불",
@@ -7091,8 +7082,7 @@
       {
         "title": "좋은 아침 성전입니다",
         "start": "09:00",
-        "end": "09:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/492a4257b283bd83d0f5.jpg"
+        "end": "09:55"
       },
       {
         "title": "5분 명상",
@@ -7113,7 +7103,8 @@
       {
         "title": "무명을 밝히고",
         "start": "11:00",
-        "end": "12:00"
+        "end": "12:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d8b61aa3ff9116c7c15c.jpg"
       },
       {
         "title": "정오종합뉴스",
@@ -7140,7 +7131,8 @@
       {
         "title": "팝 포 유",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "경제와 생활뉴스",
@@ -7150,13 +7142,13 @@
       {
         "title": "팝 포 유",
         "start": "17:05",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/20d8fb5ccd5b6b72f450.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
         "start": "18:00",
-        "end": "18:20",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/1500258c1675475cb5a6.png"
+        "end": "18:20"
       },
       {
         "title": "뉴스의 정석",
@@ -7166,8 +7158,7 @@
       {
         "title": "별빛 아름다운 저녁, 주석입니다",
         "start": "19:00",
-        "end": "20:55",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/5e83e5d261ec1fa21e43.jpg"
+        "end": "20:55"
       },
       {
         "title": "각밀스님의 염화미소",
@@ -7177,13 +7168,13 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
+        "end": "23:00"
       },
       {
         "title": "한밤의 BGM",
         "start": "23:00",
-        "end": "23:55"
+        "end": "23:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/c8ef88aefac3df52351e.jpg"
       },
       {
         "title": "5분 명상",
@@ -7195,16 +7186,16 @@
   "CPBC 가톨릭": {
     "friday": [
       {
-        "title": "선물 같은 하루, 신나라입니다 1부(재)",
+        "title": "송년특집 <2026 서울 청년 음악 페스티벌> 1부",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/23/UFJ1792719736438.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/24/gWJ1798075233306.jpg"
       },
       {
-        "title": "선물 같은 하루, 신나라입니다 2부(재)",
+        "title": "송년특집 <2026 서울 청년 음악 페스티벌> 2부",
         "start": "01:00",
         "end": "02:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/23/UFJ1792719736438.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/24/gWJ1798075233306.jpg"
       },
       {
         "title": "매일미사",
@@ -7565,7 +7556,7 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/EAt1784849082479.jpg"
       },
       {
-        "title": "성탄특집 그대에게 평화를 김지현입니다 <7일의 축하, 그대에게 성탄을!>",
+        "title": "그대에게 평화를 김지현입니다",
         "start": "06:03",
         "end": "06:50",
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/25/Gdq1792893125424.jpg"
@@ -13801,12 +13792,6 @@
     ],
     "weekday": [
       {
-        "title": "FM영화음악 김세윤입니다",
-        "start": "00:00",
-        "end": "05:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
-      },
-      {
         "title": "여기는 MBC FM4U",
         "start": "05:00",
         "end": "05:05"
@@ -13870,7 +13855,7 @@
       {
         "title": "친한친구 이현입니다",
         "start": "22:00",
-        "end": "00:00"
+        "end": "05:00"
       }
     ]
   },
@@ -17702,7 +17687,7 @@
         "end": "14:20"
       },
       {
-        "title": "즐거운 오후2시",
+        "title": "즐거운 오후 2시",
         "start": "14:20",
         "end": "15:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17741,7 +17726,7 @@
         "image": "https://img.imbc.com/adams/Program/20174/131358464227896486_Big_C.png"
       },
       {
-        "title": "뉴스(18:00)",
+        "title": "커스텀 프로그램",
         "start": "18:00",
         "end": "18:05"
       },
@@ -22174,9 +22159,22 @@
     ],
     "weekday": [
       {
-        "title": "정기정파",
+        "title": "한밤의 플레이리스트",
         "start": "00:00",
-        "end": "05:00"
+        "end": "01:00",
+        "image": "https://www.tbc.co.kr/uploads/program/top_fm_playlist.jpg"
+      },
+      {
+        "title": "애프터 클럽",
+        "start": "01:00",
+        "end": "03:00",
+        "image": "http://img2.sbs.co.kr/img/sbs_cms/PG/2018/09/07/PG37851258_w640_h360.jpg"
+      },
+      {
+        "title": "드림FM 뮤직스테이션",
+        "start": "03:00",
+        "end": "05:00",
+        "image": "https://www.tbc.co.kr/uploads/program/top_fm_dream_fm.jpg"
       },
       {
         "title": "이인권의 펀펀투데이",
@@ -23060,7 +23058,7 @@
         "end": "06:52"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 (재)",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23080,8 +23078,13 @@
         "end": "10:00"
       },
       {
-        "title": "BGM",
+        "title": "[특집]밤섬, 마포를 품다",
         "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "title": "건강브런치",
+        "start": "11:00",
         "end": "12:00"
       },
       {
@@ -23095,7 +23098,7 @@
         "end": "15:00"
       },
       {
-        "title": "타인의 취향 (재)",
+        "title": "BGM",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23105,7 +23108,7 @@
         "end": "17:00"
       },
       {
-        "title": "BGM",
+        "title": "3인3색 뻔뻔보라",
         "start": "17:00",
         "end": "18:00"
       },
@@ -23115,27 +23118,27 @@
         "end": "19:00"
       },
       {
-        "title": "왁자지껄0020 [서강대 서라운드]",
+        "title": "BGM",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "블록킹 (재)",
+        "title": "마음의 밑줄 (재)",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이대원의 마스스테이션 (재)",
+        "title": "BGM",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "한일뮤직다방",
+        "title": "L양장점",
         "start": "22:00",
         "end": "23:00"
       },
       {
-        "title": "BGM",
+        "title": "뮤직홈 [바람종의 바람그리기]",
         "start": "23:00",
         "end": "00:00"
       }
@@ -23355,27 +23358,27 @@
         "end": "08:00"
       },
       {
-        "title": "모두꽃별",
+        "title": "132 라디오 / 거시기프로젝트",
         "start": "08:00",
         "end": "09:00"
       },
       {
-        "title": "천(人)천색 만(in)만색",
+        "title": "한중동행라디오 / 전북까바얀 라디오",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "제작자협의회기획방송",
+        "title": "스포츠 전북 (재)",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "영화 vs 영화",
+        "title": "라디오 책갈피 (재)",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "오늘은 놀자 (재)",
+        "title": "오늘은 놀자",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23385,42 +23388,42 @@
         "end": "14:00"
       },
       {
-        "title": "독립영화 붐은 온다",
+        "title": "DSB메아리",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "다양성을 말하다",
+        "title": "유일한 마감 작전! / 평생학습 라디오플러스",
         "start": "15:00",
         "end": "16:00"
       },
       {
-        "title": "전주 이야기, 바들 / 우뉴의 오늘은 어때요?",
+        "title": "우리동네 안테나",
         "start": "16:00",
         "end": "17:00"
       },
       {
-        "title": "스포츠 전북 (재)",
+        "title": "제작자협의회 기획방송 (재)",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "6시, 특별한 저녁",
+        "title": "뿌디의 추억의 팝스",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "영월FM, 김수영의 재즈여행",
+        "title": "파일럿 방송",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "오늘 당신의 하루",
+        "title": "열린라디오",
         "start": "20:00",
         "end": "21:00"
       },
       {
-        "title": "이다민의 낭독방, 베낭녀",
+        "title": "월간 오디오 드라마 '달의 조각'",
         "start": "21:00",
         "end": "21:30"
       },
@@ -23590,7 +23593,7 @@
     ],
     "weekday": [
       {
-        "title": "라디오 속 동행(재) · 갓난어른 · 구름처럼 강물처럼",
+        "title": "라디오 속 동행(재) · 신박동화 · 우리의 이름은",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23600,22 +23603,22 @@
         "end": "09:00"
       },
       {
-        "title": "뮤직 앤 컬처",
+        "title": "클래식",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "라디오의 재발견 · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견 · 나는 행복합니다 · 전규원의 행복한 라디오",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "공동체 희망 릴레이 · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이 · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "라디오 속 동행 · 신박동화 · 우리의 이름은",
+        "title": "라디오 속 동행 · 내 멋대로 해라 · 고랑이랑",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23625,12 +23628,12 @@
         "end": "14:00"
       },
       {
-        "title": "국악이 흐르는 풍류 사랑방",
+        "title": "R&B SOUL",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "라디오의 재발견(재) · 이주민이 사랑하는 지구의 녹음실",
+        "title": "라디오의 재발견(재) · 나는 행복합니다 · 전규원의 행복한 라디오",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23640,22 +23643,22 @@
         "end": "17:00"
       },
       {
-        "title": "최신가요",
+        "title": "월드",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "공동체 희망 릴레이(재) · 랄랄라 라디오 옴니버스 · 하나뿐인 지구에대한 예의",
+        "title": "공동체 희망 릴레이(재) · 우리들의 레트로 타임 · 쓰고 떠드는 걸",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "나도DJ · 뮤직 앤 컬처 (생)",
+        "title": "나도DJ · 클래식",
         "start": "19:00",
         "end": "21:00"
       },
       {
-        "title": "이주노동자 방송 (중국)",
+        "title": "이주노동자 방송 (인도네시아)",
         "start": "21:00",
         "end": "23:00"
       }

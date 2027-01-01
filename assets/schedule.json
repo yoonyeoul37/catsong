@@ -558,8 +558,13 @@
     ],
     "friday": [
       {
-        "title": "최정원의 당신을 향한 노래 (재)",
+        "title": "2026 송구영신 예배 중계방송",
         "start": "00:00",
+        "end": "01:10"
+      },
+      {
+        "title": "최정원의 당신을 향한 노래 (재)",
+        "start": "01:10",
         "end": "01:55"
       },
       {
@@ -737,9 +742,16 @@
         "end": "21:05"
       },
       {
-        "title": "2026 성탄실황예배",
+        "title": "새롭게 하소서 (라디오)",
         "start": "21:05",
-        "end": "21:35"
+        "end": "21:29",
+        "image": "https://www.cbs.co.kr/data/cbs/upload/save/program/cbs16859294015278.png"
+      },
+      {
+        "title": "5분 메시지",
+        "start": "21:29",
+        "end": "21:35",
+        "image": "https://www.cbs.co.kr/data/cbs/upload/save/program/cbs16907956068987.jpg"
       },
       {
         "title": "라디오강단",
@@ -1460,21 +1472,36 @@
       {
         "title": "뉴스와이드",
         "start": "18:00",
-        "end": "18:10"
+        "end": "18:18"
       },
       {
-        "title": "[특집다큐] 우리들의 해방일지 1부",
-        "start": "18:10",
+        "title": "NEWS FM 날씨와 교통",
+        "start": "18:18",
+        "end": "18:20"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start": "18:20",
+        "end": "18:57"
+      },
+      {
+        "title": "57분 날씨와 교통",
+        "start": "18:57",
         "end": "19:00"
       },
       {
         "title": "뉴스와이드",
         "start": "19:00",
-        "end": "19:10"
+        "end": "19:18"
       },
       {
-        "title": "[특집다큐] 우리들의 해방일지 2부",
-        "start": "19:10",
+        "title": "NEWS FM 날씨와 교통",
+        "start": "19:18",
+        "end": "19:20"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start": "19:20",
         "end": "19:57"
       },
       {
@@ -3293,13 +3320,13 @@
         "title": "힘찬 라디오",
         "start": "08:00",
         "end": "08:45",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202608/4b196afa-dbbe-4a64-b17a-9d392b4d4560.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/cfb28ff5-0946-4ded-9fc7-2ff0846c2cb8.png"
       },
       {
         "title": "날마다 살아나는 큐티",
         "start": "08:45",
         "end": "09:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202608/4b196afa-dbbe-4a64-b17a-9d392b4d4560.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/cfb28ff5-0946-4ded-9fc7-2ff0846c2cb8.png"
       },
       {
         "title": "사랑의 뜰안",
@@ -3308,7 +3335,7 @@
         "image": "https://seoul.febc.net/fileupload/ogImage/202604/b8aa6346-fb69-4aca-8157-3094f98de443.jpg"
       },
       {
-        "title": "내가 매일 기쁘게",
+        "title": "찬양과 함께",
         "start": "09:10",
         "end": "09:20",
         "image": "https://seoul.febc.net/fileupload/ogImage/202604/b8aa6346-fb69-4aca-8157-3094f98de443.jpg"
@@ -3389,7 +3416,7 @@
         "title": "오후의 열린 광장",
         "start": "15:00",
         "end": "16:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202610/6cffb7dd-ecd8-4f67-98f3-d6ded600cf9f.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202701/8c104d45-91ac-47ae-9055-67f4d742d8f1.jpg"
       },
       {
         "title": "진리의 등대",
@@ -3407,13 +3434,13 @@
         "title": "같이 걸어가기",
         "start": "17:00",
         "end": "17:45",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202511/4ed0bb6e-6207-457a-8b92-fb88d2efb9be.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/5048705e-cf46-4ccb-b7d5-8a2ae83967fa.jpg"
       },
       {
-        "title": "은혜의 단비",
+        "title": "찬양과 함께",
         "start": "17:45",
         "end": "18:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202511/4ed0bb6e-6207-457a-8b92-fb88d2efb9be.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/5048705e-cf46-4ccb-b7d5-8a2ae83967fa.jpg"
       },
       {
         "title": "성경의 무림고수를 찾아서",
@@ -3452,7 +3479,7 @@
         "image": "https://seoul.febc.net/fileupload/ogImage/202408/3a45768d-6732-4fbc-a204-948c66e9f1e6.png"
       },
       {
-        "title": "찬양BGM",
+        "title": "찬양과 함께",
         "start": "21:30",
         "end": "21:50",
         "image": "https://seoul.febc.net/fileupload/ogImage/202408/3a45768d-6732-4fbc-a204-948c66e9f1e6.png"
@@ -3467,7 +3494,7 @@
         "title": "오늘의 은혜, 내일의 소망",
         "start": "22:00",
         "end": "23:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202610/f644af92-5dc2-4180-b8f5-1a70492ba6c0.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202701/a6bfbcf2-54c6-48d2-883e-0633ffa4c21a.jpg"
       },
       {
         "title": "김도현의 샬롬나잇",
@@ -5643,12 +5670,12 @@
   "국악FM": {
     "friday": [
       {
-        "title": "국악방송이 정한 2015년 [이 달의 국악인]",
+        "title": "국악으로 여는 새아침",
         "start": "00:00",
-        "end": "00:00"
+        "end": "01:00"
       },
       {
-        "title": "[특별편성] 국악방송 재난대비 특집방송 지진",
+        "title": "[특별편성] 국악방송 재난대비 특집방송 폭염편",
         "start": "01:30",
         "end": "02:00"
       },
@@ -5676,7 +5703,7 @@
         "image": "https://www.igbf.kr/DataFiles/Radio/PROG/sunshine.jpg"
       },
       {
-        "title": "석가탄신일 특집 천년소리 풍경",
+        "title": "부처님 오신 날 특집 국악방송 음향다큐멘터리 ‘인연사, 모두가 음악이라네’",
         "start": "08:00",
         "end": "09:00"
       },
@@ -5691,17 +5718,17 @@
         "end": "12:00"
       },
       {
-        "title": "특집토론회 - 창작의 시대, 전통을 말하다",
+        "title": "2015년 장애인의 날 특집 방송 “보이지 않는 소리꾼, 조동문이 사는 세상...”",
         "start": "09:00",
-        "end": "11:00"
+        "end": "10:00"
       },
       {
-        "title": "문화의 날 특집 [찬란한 유산, 조선왕실 의궤]",
+        "title": "자이니치, 공존의 아리랑 2부",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "국악방송 송년특집",
+        "title": "구술프로젝트, 남기고 싶은 이야기 - 정명숙",
         "start": "11:00",
         "end": "12:00"
       },
@@ -5711,12 +5738,12 @@
         "end": "15:00"
       },
       {
-        "title": "[특별편성] 故 이은주 명창 삼가 고인의 명복을 빕니다.",
+        "title": "故 김용택 명인 추모방송",
         "start": "13:00",
         "end": "14:00"
       },
       {
-        "title": "바투의 경복궁 상사디야",
+        "title": "남도국악방송 개국식 및 기념공연 “남도의 바람”",
         "start": "14:00",
         "end": "16:00"
       },
@@ -5726,15 +5753,14 @@
         "end": "16:30"
       },
       {
-        "title": "국악방송 수장고 [다큐 음악드라마 3부작 '내 소원은 조선의 남자, 양반이라오'] 2부",
+        "title": "국악방송 수장고 [다큐 음악드라마 3부작 '내 소원은 조선의 남자, 양반이라오'] 3부",
         "start": "15:30",
         "end": "17:00"
       },
       {
-        "title": "풍류가 좋다 [광주]",
+        "title": "9월 고전의 숨결",
         "start": "16:00",
-        "end": "18:00",
-        "image": "https://www.igbf.kr/DataFiles/Radio/PROG/pr_cc_1500.jpg"
+        "end": "17:40"
       },
       {
         "title": "설특집 두근두근, 음악여행 [바람, 향기 스치다]",
@@ -5742,9 +5768,9 @@
         "end": "20:00"
       },
       {
-        "title": "특별생중계",
+        "title": "3부작 3부",
         "start": "17:00",
-        "end": "19:30"
+        "end": "18:00"
       },
       {
         "title": "국악은 내친구 어린이날 특집 ‘빛나라! 샛별명창!’",
@@ -5752,9 +5778,9 @@
         "end": "18:00"
       },
       {
-        "title": "국악방송 8·15특집 다큐멘터리 동행",
+        "title": "수상한 국악매뉴얼- 달인잡는 임기응변",
         "start": "18:00",
-        "end": "19:00"
+        "end": "18:30"
       },
       {
         "title": "2023 제17회 21c한국음악프로젝트 본선 경연대회",
@@ -5767,12 +5793,12 @@
         "end": "22:00"
       },
       {
-        "title": "心韶 김천흥 翁 타계 추모 특집방송",
+        "title": "임방울 명창 타계 60주년 특집 드라마",
         "start": "19:00",
-        "end": "19:30"
+        "end": "20:00"
       },
       {
-        "title": "국악방송 송년특집",
+        "title": "2022 추석특집 라디오 창극",
         "start": "19:30",
         "end": "21:00"
       },
@@ -5782,7 +5808,7 @@
         "end": "21:00"
       },
       {
-        "title": "2020 국악방송 특별기획_재택음악감상프로그램 '사가청악' 첫째날",
+        "title": "다시 만나는 20년, 네번째 이야기",
         "start": "20:00",
         "end": "21:00"
       },
@@ -5792,14 +5818,14 @@
         "end": "22:00"
       },
       {
-        "title": "구술프로젝트, 남기고 싶은 이야기 - 채향순 명무",
+        "title": "구술프로젝트, 남기고 싶은 이야기 - 이용옥",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "음악편지가 전하는 \"겨울이야기\"",
+        "title": "특집 다큐드라마 3부작 ‘경계에 서서’2부",
         "start": "22:00",
-        "end": "00:00"
+        "end": "23:00"
       },
       {
         "title": "[송년,신년 특집] 청마(靑馬)타고 오는 국악이 있어",
@@ -5809,12 +5835,12 @@
     ],
     "saturday": [
       {
-        "title": "국악방송이 정한 2015년 [이 달의 국악인]",
+        "title": "국악으로 여는 새아침",
         "start": "00:00",
-        "end": "00:00"
+        "end": "01:00"
       },
       {
-        "title": "[특별편성] 국악방송 재난대비 특집방송 지진",
+        "title": "[특별편성] 국악방송 재난대비 특집방송 폭염편",
         "start": "01:30",
         "end": "02:00"
       },
@@ -5842,7 +5868,7 @@
         "image": "https://www.igbf.kr/DataFiles/Radio/PROG/sunshine.jpg"
       },
       {
-        "title": "석가탄신일 특집 천년소리 풍경",
+        "title": "부처님 오신 날 특집 국악방송 음향다큐멘터리 ‘인연사, 모두가 음악이라네’",
         "start": "08:00",
         "end": "09:00"
       },
@@ -5857,17 +5883,17 @@
         "end": "12:00"
       },
       {
-        "title": "특집토론회 - 창작의 시대, 전통을 말하다",
+        "title": "2015년 장애인의 날 특집 방송 “보이지 않는 소리꾼, 조동문이 사는 세상...”",
         "start": "09:00",
-        "end": "11:00"
+        "end": "10:00"
       },
       {
-        "title": "문화의 날 특집 [찬란한 유산, 조선왕실 의궤]",
+        "title": "자이니치, 공존의 아리랑 2부",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "국악방송 송년특집",
+        "title": "구술프로젝트, 남기고 싶은 이야기 - 정명숙",
         "start": "11:00",
         "end": "12:00"
       },
@@ -5877,12 +5903,12 @@
         "end": "15:00"
       },
       {
-        "title": "[특별편성] 故 이은주 명창 삼가 고인의 명복을 빕니다.",
+        "title": "故 김용택 명인 추모방송",
         "start": "13:00",
         "end": "14:00"
       },
       {
-        "title": "바투의 경복궁 상사디야",
+        "title": "남도국악방송 개국식 및 기념공연 “남도의 바람”",
         "start": "14:00",
         "end": "16:00"
       },
@@ -5892,15 +5918,14 @@
         "end": "16:30"
       },
       {
-        "title": "국악방송 수장고 [다큐 음악드라마 3부작 '내 소원은 조선의 남자, 양반이라오'] 2부",
+        "title": "국악방송 수장고 [다큐 음악드라마 3부작 '내 소원은 조선의 남자, 양반이라오'] 3부",
         "start": "15:30",
         "end": "17:00"
       },
       {
-        "title": "풍류가 좋다 [광주]",
+        "title": "9월 고전의 숨결",
         "start": "16:00",
-        "end": "18:00",
-        "image": "https://www.igbf.kr/DataFiles/Radio/PROG/pr_cc_1500.jpg"
+        "end": "17:40"
       },
       {
         "title": "설특집 두근두근, 음악여행 [바람, 향기 스치다]",
@@ -5908,9 +5933,9 @@
         "end": "20:00"
       },
       {
-        "title": "특별생중계",
+        "title": "3부작 3부",
         "start": "17:00",
-        "end": "19:30"
+        "end": "18:00"
       },
       {
         "title": "국악은 내친구 어린이날 특집 ‘빛나라! 샛별명창!’",
@@ -5918,9 +5943,9 @@
         "end": "18:00"
       },
       {
-        "title": "국악방송 8·15특집 다큐멘터리 동행",
+        "title": "수상한 국악매뉴얼- 달인잡는 임기응변",
         "start": "18:00",
-        "end": "19:00"
+        "end": "18:30"
       },
       {
         "title": "2023 제17회 21c한국음악프로젝트 본선 경연대회",
@@ -5933,12 +5958,12 @@
         "end": "22:00"
       },
       {
-        "title": "心韶 김천흥 翁 타계 추모 특집방송",
+        "title": "임방울 명창 타계 60주년 특집 드라마",
         "start": "19:00",
-        "end": "19:30"
+        "end": "20:00"
       },
       {
-        "title": "국악방송 송년특집",
+        "title": "2022 추석특집 라디오 창극",
         "start": "19:30",
         "end": "21:00"
       },
@@ -5948,7 +5973,7 @@
         "end": "21:00"
       },
       {
-        "title": "2020 국악방송 특별기획_재택음악감상프로그램 '사가청악' 첫째날",
+        "title": "다시 만나는 20년, 네번째 이야기",
         "start": "20:00",
         "end": "21:00"
       },
@@ -5958,14 +5983,14 @@
         "end": "22:00"
       },
       {
-        "title": "구술프로젝트, 남기고 싶은 이야기 - 채향순 명무",
+        "title": "구술프로젝트, 남기고 싶은 이야기 - 이용옥",
         "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "음악편지가 전하는 \"겨울이야기\"",
+        "title": "특집 다큐드라마 3부작 ‘경계에 서서’2부",
         "start": "22:00",
-        "end": "00:00"
+        "end": "23:00"
       },
       {
         "title": "[송년,신년 특집] 청마(靑馬)타고 오는 국악이 있어",
@@ -6506,7 +6531,8 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
@@ -6522,7 +6548,8 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
@@ -6539,7 +6566,8 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25"
+        "end": "05:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
       },
       {
         "title": "경전공부",
@@ -6591,7 +6619,8 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00"
+        "end": "11:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
       },
       {
         "title": "무명을 밝히고",
@@ -6660,7 +6689,8 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00"
+        "end": "23:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
       },
       {
         "title": "한밤의 BGM",
@@ -6683,7 +6713,8 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
@@ -6699,7 +6730,8 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
@@ -6716,7 +6748,8 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25"
+        "end": "05:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
       },
       {
         "title": "경전공부",
@@ -6743,13 +6776,13 @@
       {
         "title": "대행스님의 행복한 삶을 위한 법문",
         "start": "07:00",
-        "end": "08:00"
+        "end": "08:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/0adee3447a2d7d96a838.png"
       },
       {
         "title": "세계는 한 가족",
         "start": "08:00",
-        "end": "09:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/7eec1f528cd722c51e81.png"
+        "end": "09:00"
       },
       {
         "title": "좋은 아침 성전입니다",
@@ -6764,12 +6797,14 @@
       {
         "title": "다시 듣고 싶은 명법문",
         "start": "10:00",
-        "end": "10:55"
+        "end": "10:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/2800d02b962232f785cd.png"
       },
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00"
+        "end": "11:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
       },
       {
         "title": "아름다운 초대",
@@ -6786,7 +6821,8 @@
       {
         "title": "김중연의 트로트 연구소",
         "start": "14:00",
-        "end": "15:55"
+        "end": "15:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/0b6cc302151c7f8140df.jpg"
       },
       {
         "title": "5분 명상",
@@ -6796,8 +6832,7 @@
       {
         "title": "인연 IN 가요",
         "start": "16:00",
-        "end": "17:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4da8f2b7352cfdad3d1f.jpg"
+        "end": "17:00"
       },
       {
         "title": "현주스님의 AI 불고리즘 라디오",
@@ -6819,8 +6854,7 @@
       {
         "title": "달빛, 뮤직 만다라",
         "start": "19:00",
-        "end": "21:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/bd2873c7e3491a7f397a.jpg"
+        "end": "21:00"
       },
       {
         "title": "세계음악여행",
@@ -6855,7 +6889,8 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25"
+        "end": "05:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
       },
       {
         "title": "경전공부",
@@ -6888,7 +6923,8 @@
       {
         "title": "인생은 아름다워",
         "start": "08:00",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/a2bf06be350d7804ce51.png"
       },
       {
         "title": "좋은 아침 성전입니다",
@@ -6909,7 +6945,8 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00"
+        "end": "11:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
       },
       {
         "title": "아름다운 초대",
@@ -6926,7 +6963,8 @@
       {
         "title": "김중연의 트로트 연구소",
         "start": "14:00",
-        "end": "15:55"
+        "end": "15:55",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/0b6cc302151c7f8140df.jpg"
       },
       {
         "title": "5분 명상",
@@ -6936,8 +6974,7 @@
       {
         "title": "인연 IN 가요",
         "start": "16:00",
-        "end": "17:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4da8f2b7352cfdad3d1f.jpg"
+        "end": "17:00"
       },
       {
         "title": "룸비니 동산",
@@ -6947,7 +6984,8 @@
       {
         "title": "장병의 시간",
         "start": "17:30",
-        "end": "18:00"
+        "end": "18:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/25c79ee166aad47eeb6d.jpg"
       },
       {
         "title": "운문사 우리말 저녁예불",
@@ -6963,8 +7001,7 @@
       {
         "title": "달빛, 뮤직 만다라",
         "start": "19:00",
-        "end": "21:00",
-        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/bd2873c7e3491a7f397a.jpg"
+        "end": "21:00"
       },
       {
         "title": "세계음악여행",
@@ -6992,7 +7029,8 @@
       {
         "title": "영인스님의 천수경(재)",
         "start": "00:40",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/6e8e0a8c36d815d471a5.png"
       },
       {
         "title": "경전공부",
@@ -7008,7 +7046,8 @@
       {
         "title": "혜주스님의 생명을 위한 명상",
         "start": "01:45",
-        "end": "02:00"
+        "end": "02:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/adc7e863a5dde2c19717.png"
       },
       {
         "title": "새벽 명상",
@@ -7025,7 +7064,8 @@
       {
         "title": "아침 예불",
         "start": "05:00",
-        "end": "05:25"
+        "end": "05:25",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/ee25df5c3c245806f5b9.png"
       },
       {
         "title": "경전공부",
@@ -7078,7 +7118,8 @@
       {
         "title": "신행 365일",
         "start": "10:55",
-        "end": "11:00"
+        "end": "11:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/d5b01daef672568d9b8d.png"
       },
       {
         "title": "무명을 밝히고",
@@ -7147,7 +7188,8 @@
       {
         "title": "밤의 창가에서",
         "start": "21:00",
-        "end": "23:00"
+        "end": "23:00",
+        "image": "https://m.bbsi.co.kr/M/UploadProgramImg/4cd5e55c9088a2602ca8.jpg"
       },
       {
         "title": "한밤의 BGM",
@@ -7261,10 +7303,10 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/23/UFJ1792719736438.jpg"
       },
       {
-        "title": "기도의 오솔길 전영금 수녀입니다",
+        "title": "기도의 오솔길 유지영 수녀입니다",
         "start": "16:00",
         "end": "16:50",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/27/7yh1730003113408-1280-720.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2027/01/01/Xbu1798737610277.jpg"
       },
       {
         "title": "오늘의 강론(재)",
@@ -7327,10 +7369,10 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/S9l1784849297482.jpg"
       },
       {
-        "title": "기도의 오솔길 전영금 수녀입니다(재)",
+        "title": "기도의 오솔길 유지영 수녀입니다(재)",
         "start": "23:00",
         "end": "23:50",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/27/7yh1730003113408-1280-720.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2027/01/01/Xbu1798737610277.jpg"
       },
       {
         "title": "오늘의 강론(삼)",
@@ -7693,7 +7735,7 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/EAt1784849082479.jpg"
       },
       {
-        "title": "성탄특집 그대에게 평화를 김지현입니다 <7일의 축하, 그대에게 성탄을!>",
+        "title": "그대에게 평화를 김지현입니다",
         "start": "06:03",
         "end": "06:50",
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/25/Gdq1792893125424.jpg"
@@ -7705,13 +7747,13 @@
         "image": "https://img.cpbc.co.kr/cpbc_cms/2022/11/16/N8W1668579687696-1280-720.jpg"
       },
       {
-        "title": "연말연시 특집 오수진의 행복을 여는 아침 <2027 환승역> 1부",
+        "title": "오수진의 행복을 여는 아침 1부",
         "start": "07:00",
         "end": "08:00",
         "image": "https://img.cpbc.co.kr/cpbc_cms/2023/10/29/jHV1698553416330-1280-720.png"
       },
       {
-        "title": "연말연시 특집 오수진의 행복을 여는 아침 <2027 환승역> 2부",
+        "title": "오수진의 행복을 여는 아침 2부",
         "start": "08:00",
         "end": "09:00",
         "image": "https://img.cpbc.co.kr/cpbc_cms/2023/10/29/jHV1698553416330-1280-720.png"
@@ -7741,46 +7783,34 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/HHq1784849801840.jpg"
       },
       {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 1부",
+        "title": "신부님 신부님 우리 신부님 1부",
         "start": "12:15",
         "end": "13:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
+        "image": "https://img.cpbc.co.kr/cpbc_cms/2025/10/27/84N1761531951294-1280-720.jpg"
       },
       {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 2부",
+        "title": "신부님 신부님 우리 신부님 2부",
         "start": "13:00",
-        "end": "13:30",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
-      },
-      {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 3부",
-        "start": "13:30",
         "end": "14:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
+        "image": "https://img.cpbc.co.kr/cpbc_cms/2025/10/27/84N1761531951294-1280-720.jpg"
       },
       {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 4부",
+        "title": "선물 같은 하루, 신나라입니다 1부",
         "start": "14:00",
-        "end": "14:30",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
-      },
-      {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 5부",
-        "start": "14:30",
         "end": "15:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/23/UFJ1792719736438.jpg"
       },
       {
-        "title": "2026 cpbc ‘함께 프로젝트’ 청년이 잇다! 6부",
+        "title": "선물 같은 하루, 신나라입니다 2부",
         "start": "15:00",
         "end": "16:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/29/h8g1798531693097.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/23/UFJ1792719736438.jpg"
       },
       {
-        "title": "기도의 오솔길 전영금 수녀입니다",
+        "title": "기도의 오솔길 유지영 수녀입니다",
         "start": "16:00",
         "end": "16:50",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/27/7yh1730003113408-1280-720.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2027/01/01/Xbu1798737610277.jpg"
       },
       {
         "title": "오늘의 강론(재)",
@@ -7813,10 +7843,10 @@
         "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/29/Uog1730160581015-1280-720.jpg"
       },
       {
-        "title": "송년특집 <2026 수고했어 올해도>",
+        "title": "음악이 있는 저녁풍경 김형중입니다 2부",
         "start": "20:00",
         "end": "21:00",
-        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/12/24/QUd1798073586962.jpg"
+        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/29/Uog1730160581015-1280-720.jpg"
       },
       {
         "title": "한반도 평화를 위한 기도",
@@ -7831,7 +7861,7 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/26/QFR1793005536214.jpg"
       },
       {
-        "title": "성탄특집 그대에게 평화를 김지현입니다 <7일의 축하, 그대에게 성탄을!>(재)",
+        "title": "그대에게 평화를 김지현입니다(재)",
         "start": "22:00",
         "end": "22:45",
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/10/25/Gdq1792893125424.jpg"
@@ -7843,10 +7873,10 @@
         "image": "https://img.cpbc.co.kr/img/cpbc_cms/2026/07/24/S9l1784849297482.jpg"
       },
       {
-        "title": "기도의 오솔길 전영금 수녀입니다(재)",
+        "title": "기도의 오솔길 유지영 수녀입니다(재)",
         "start": "23:00",
         "end": "23:50",
-        "image": "https://img.cpbc.co.kr/cpbc_cms/2024/10/27/7yh1730003113408-1280-720.jpg"
+        "image": "https://img.cpbc.co.kr/img/cpbc_cms/2027/01/01/Xbu1798737610277.jpg"
       },
       {
         "title": "오늘의 강론(삼)",
@@ -8078,7 +8108,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -8370,7 +8400,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -8656,7 +8686,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -8948,7 +8978,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -9240,7 +9270,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -9526,7 +9556,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -9818,7 +9848,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -10110,7 +10140,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -10396,7 +10426,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -10682,7 +10712,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -10968,7 +10998,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -11254,7 +11284,7 @@
         "title": "tbn플레이리스트",
         "start": "00:00",
         "end": "06:00",
-        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236490282.jpg"
+        "image": "https://www.tbn.or.kr/file/broadcast/image/20241209/17337236322552.jpg"
       },
       {
         "title": "굿모닝 코리아",
@@ -11868,7 +11898,7 @@
         "title": "힘찬 라디오",
         "start": "09:00",
         "end": "09:30",
-        "image": "https://jeju.febc.net/fileupload/ogImage/202608/4b196afa-dbbe-4a64-b17a-9d392b4d4560.jpg"
+        "image": "https://jeju.febc.net/fileupload/ogImage/202612/cfb28ff5-0946-4ded-9fc7-2ff0846c2cb8.png"
       },
       {
         "title": "힘내세요! 제주극동방송이 기도합니다",
@@ -12664,8 +12694,7 @@
       {
         "title": "아침 & 뉴스 , 류수민입니다 1,2 부",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -12676,19 +12705,18 @@
         "title": "김종배의 시선집중 1,2 부",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "김종배의 시선집중 3 부",
         "start": "08:00",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "이진우의 손에 잡히는 경제",
         "start": "08:30",
-        "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "end": "09:00"
       },
       {
         "title": "뉴스",
@@ -12754,7 +12782,7 @@
         "title": "트로트 라디오 1,2부",
         "start": "14:20",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -12765,7 +12793,7 @@
         "title": "트로트 라디오 3,4부",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -12891,7 +12919,8 @@
       {
         "title": "김경일의 물음표",
         "start": "06:05",
-        "end": "07:00"
+        "end": "07:00",
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -12902,7 +12931,7 @@
         "title": "김종배의 시선집중 1,2 부",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -12912,7 +12941,8 @@
       {
         "title": "권용주, 강다솜의 차카차카 1,2부",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -12977,7 +13007,7 @@
         "title": "트로트 라디오 1,2부",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -12988,7 +13018,7 @@
         "title": "트로트 라디오 3,4부",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -13124,7 +13154,7 @@
         "title": "김종배의 시선집중 1,2 부",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -13134,7 +13164,8 @@
       {
         "title": "권용주, 강다솜의 차카차카 1,2부",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -13199,7 +13230,7 @@
         "title": "트로트 라디오 1,2부",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -13210,7 +13241,7 @@
         "title": "트로트 라디오 3,4부",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -13328,15 +13359,14 @@
         "image": "https://img.imbc.com/adams/Program/20268/134308187599646511.jpg"
       },
       {
-        "title": "뉴스투데이",
+        "title": "뉴스",
         "start": "06:00",
-        "end": "06:15"
+        "end": "06:05"
       },
       {
-        "title": "아침 & 뉴스 , 류수민입니다 1,2 부",
-        "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "title": "라디오북클럽 1,2부",
+        "start": "06:05",
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -13347,19 +13377,18 @@
         "title": "김종배의 시선집중 1,2 부",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "김종배의 시선집중 3 부",
+        "title": "뉴스",
         "start": "08:00",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:05"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카 1,2부",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -13389,10 +13418,9 @@
         "end": "11:05"
       },
       {
-        "title": "오승훈의 이과학 저과학 1,2부",
+        "title": "정치인싸 1,2부",
         "start": "11:05",
-        "end": "12:00",
-        "image": "https://img.imbc.com/adams/Program/20266/134249302825421098_Big_C.png"
+        "end": "12:00"
       },
       {
         "title": "뉴스",
@@ -13419,13 +13447,13 @@
       {
         "title": "2시 종합 뉴스",
         "start": "14:00",
-        "end": "14:20"
+        "end": "14:10"
       },
       {
         "title": "트로트 라디오 1,2부",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -13436,7 +13464,7 @@
         "title": "트로트 라디오 3,4부",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -13477,10 +13505,9 @@
         "end": "19:10"
       },
       {
-        "title": "이정민의 뉴스하이킥 3,4부",
+        "title": "김치형의 뉴스하이킥 3,4부",
         "start": "19:10",
-        "end": "20:00",
-        "image": "https://img.imbc.com/adams/Program/202611/134398635022157637_Big_C.png"
+        "end": "20:00"
       },
       {
         "title": "뉴스",
@@ -13533,7 +13560,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -13616,7 +13644,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -13699,7 +13728,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -13782,7 +13812,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -13856,7 +13887,7 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "아이돌 라디오",
+        "title": "스포왕 고영배",
         "start": "22:00",
         "end": "00:00"
       }
@@ -13898,8 +13929,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:05",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -13910,13 +13940,12 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "이진우의 손에 잡히는 경제",
         "start": "08:30",
-        "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "end": "09:00"
       },
       {
         "title": "뉴스(09:00)",
@@ -13960,7 +13989,7 @@
         "title": "손태진의 트로트라디오",
         "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -14064,7 +14093,8 @@
       {
         "title": "김경일의 물음표",
         "start": "06:05",
-        "end": "07:00"
+        "end": "07:00",
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "뉴스(07:00)",
@@ -14075,7 +14105,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스(08:00)",
@@ -14085,7 +14115,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스(09:00)",
@@ -14128,7 +14159,7 @@
         "title": "손태진의 트로트라디오",
         "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -14231,7 +14262,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스(08:00)",
@@ -14241,7 +14272,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스(09:00)",
@@ -14284,7 +14316,7 @@
         "title": "손태진의 트로트라디오",
         "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -14376,8 +14408,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -14388,13 +14419,12 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "이진우의 손에 잡히는 경제",
         "start": "08:30",
-        "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "end": "09:00"
       },
       {
         "title": "뉴스(09:00)",
@@ -14435,10 +14465,10 @@
         "end": "14:20"
       },
       {
-        "title": "임서영과 김준규의 즐거운 오후2시 1,2부",
+        "title": "손태진의 트로트 라디오 1,2부",
         "start": "14:20",
         "end": "15:00",
-        "image": "https://jejumbc.com/storage/program/main/2026/09/07/20260907132150ahWmSo3nv3ny1IGi8D4y.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(15:00)",
@@ -14446,10 +14476,10 @@
         "end": "15:05"
       },
       {
-        "title": "임서영과 김준규의 즐거운 오후2시 3,4부",
+        "title": "손태진의 트로트 라디오 3,4부",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://jejumbc.com/storage/program/main/2026/09/07/20260907132150ahWmSo3nv3ny1IGi8D4y.jpg"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -14535,7 +14565,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -14614,14 +14645,16 @@
       {
         "title": "IDOL RADIO 시즌4",
         "start": "22:00",
-        "end": "00:00"
+        "end": "00:00",
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -14707,7 +14740,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -14793,7 +14827,8 @@
       {
         "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
-        "end": "01:00"
+        "end": "01:00",
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "아이돌 라디오 핫트랙",
@@ -14870,7 +14905,7 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 핫차트 아핫",
+        "title": "제로베이스원의 친한친구",
         "start": "22:00",
         "end": "00:00"
       }
@@ -14912,8 +14947,7 @@
       {
         "title": "아침&뉴스 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -14924,7 +14958,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "건강한 아침 한주희입니다",
@@ -15001,8 +15035,7 @@
       {
         "title": "즐거운 오후 2시",
         "start": "14:20",
-        "end": "15:00",
-        "image": "https://tjmbc.co.kr/storage/program/main/2026/06/29/20260629164850drry5ZwAV3FiLFaGXNT6.png"
+        "end": "15:00"
       },
       {
         "title": "뉴스",
@@ -15012,8 +15045,7 @@
       {
         "title": "즐거운 오후 2시",
         "start": "15:05",
-        "end": "16:00",
-        "image": "https://tjmbc.co.kr/storage/program/main/2026/06/29/20260629164850drry5ZwAV3FiLFaGXNT6.png"
+        "end": "16:00"
       },
       {
         "title": "뉴스",
@@ -15139,7 +15171,8 @@
       {
         "title": "김경일의 물음표",
         "start": "06:05",
-        "end": "07:00"
+        "end": "07:00",
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -15150,7 +15183,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -15160,7 +15193,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -15225,7 +15259,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -15236,7 +15270,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -15371,7 +15405,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -15381,7 +15415,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스",
@@ -15446,7 +15481,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -15457,7 +15492,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스",
@@ -15581,8 +15616,7 @@
       {
         "title": "아침&뉴스 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스",
@@ -15593,7 +15627,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "건강한 아침 한주희입니다",
@@ -15668,10 +15702,10 @@
         "end": "14:20"
       },
       {
-        "title": "즐거운 오후 2시",
+        "title": "2시의 머니 충전소",
         "start": "14:20",
         "end": "15:00",
-        "image": "https://tjmbc.co.kr/storage/program/main/2026/06/29/20260629164850drry5ZwAV3FiLFaGXNT6.png"
+        "image": "https://tjmbc.co.kr/storage/program/main/2026/12/24/20261224162427z4ftPXFgZSYgiE35K5Ie.png"
       },
       {
         "title": "뉴스",
@@ -15679,10 +15713,10 @@
         "end": "15:05"
       },
       {
-        "title": "즐거운 오후 2시",
+        "title": "이수진의 오늘도 좋은날",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://tjmbc.co.kr/storage/program/main/2026/06/29/20260629164850drry5ZwAV3FiLFaGXNT6.png"
+        "image": "https://tjmbc.co.kr/storage/program/main/2026/12/29/20261229093436F9hdvVLVgMerag0dHqgF.png"
       },
       {
         "title": "뉴스",
@@ -17049,8 +17083,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -17061,13 +17094,12 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "이진우의 손에 잡히는 경제",
         "start": "08:30",
-        "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "end": "09:00"
       },
       {
         "title": "뉴스(09:00)",
@@ -17236,7 +17268,8 @@
       {
         "title": "김경일의 물음표",
         "start": "06:05",
-        "end": "07:00"
+        "end": "07:00",
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "뉴스(07:00)",
@@ -17247,7 +17280,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스(08:00)",
@@ -17257,7 +17290,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스(09:00)",
@@ -17311,7 +17345,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(15:00)",
@@ -17322,7 +17356,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -17436,7 +17470,7 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "뉴스(08:00)",
@@ -17446,7 +17480,8 @@
       {
         "title": "권용주, 강다솜의 차카차카",
         "start": "08:05",
-        "end": "09:00"
+        "end": "09:00",
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "뉴스(09:00)",
@@ -17500,7 +17535,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "14:10",
         "end": "15:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(15:00)",
@@ -17511,7 +17546,7 @@
         "title": "손태진의 트로트 라디오",
         "start": "15:05",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "뉴스(16:00)",
@@ -17614,8 +17649,7 @@
       {
         "title": "아침&뉴스, 류수민입니다",
         "start": "06:15",
-        "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "end": "07:00"
       },
       {
         "title": "뉴스(07:00)",
@@ -17626,13 +17660,12 @@
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "이진우의 손에 잡히는 경제",
         "start": "08:30",
-        "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "end": "09:00"
       },
       {
         "title": "뉴스(09:00)",
@@ -17684,7 +17717,7 @@
         "end": "14:20"
       },
       {
-        "title": "즐거운 오후 2시",
+        "title": "즐거운 오후2시",
         "start": "14:20",
         "end": "15:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17695,7 +17728,7 @@
         "end": "15:05"
       },
       {
-        "title": "즐거운 오후 2시",
+        "title": "즐거운 오후2시",
         "start": "15:05",
         "end": "16:00",
         "image": "https://www.mpmbc.co.kr/storage/program/main/2026/03/09/20260309132706NDVgGkX1ZiYaA4PHN0KK.jpg"
@@ -17777,16 +17810,16 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "생방송 자갈치 아지매",
@@ -17813,9 +17846,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "오후만세",
@@ -17866,16 +17899,16 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:05",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "우리 영화볼래요?",
@@ -17888,10 +17921,10 @@
         "end": "08:57"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
+        "title": "권용주, 강다솜의 차카차카",
         "start": "08:57",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -17913,9 +17946,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "오후만세",
@@ -17961,22 +17994,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -17998,9 +18031,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "오후만세",
@@ -18046,16 +18079,16 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
         "end": "08:00",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
         "title": "생방송 자갈치 아지매",
@@ -18082,9 +18115,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "오후만세",
@@ -18131,10 +18164,10 @@
   "부산MBC FM4U": {
     "friday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -18190,18 +18223,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -18257,18 +18290,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "sunday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -18324,18 +18357,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "weekday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -18391,10 +18424,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ]
   },
@@ -18407,22 +18440,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18444,9 +18477,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18493,22 +18526,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18530,9 +18563,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18573,22 +18606,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18610,9 +18643,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18653,22 +18686,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18690,9 +18723,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18741,10 +18774,10 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "FM 아침의 행진",
@@ -18771,13 +18804,13 @@
       {
         "title": "정오의 희망곡 김군입니다",
         "start": "12:00",
-        "end": "14:20"
+        "end": "14:10"
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "The 즐거운 오후 3시",
@@ -18822,22 +18855,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18859,9 +18892,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18902,22 +18935,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -18939,9 +18972,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -18982,10 +19015,10 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "FM 아침의 행진",
@@ -19012,13 +19045,13 @@
       {
         "title": "정오의 희망곡 김군입니다",
         "start": "12:00",
-        "end": "14:20"
+        "end": "14:10"
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "15:05",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "The 즐거운 오후 3시",
@@ -19065,22 +19098,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19107,9 +19140,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -19149,22 +19182,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19186,9 +19219,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -19229,22 +19262,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19266,9 +19299,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -19309,22 +19342,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19351,9 +19384,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -19389,10 +19422,10 @@
   "MBC충북 FM4U": {
     "friday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -19454,18 +19487,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -19526,18 +19559,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "sunday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -19598,18 +19631,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "weekday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -19671,10 +19704,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ]
   },
@@ -19687,22 +19720,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19724,9 +19757,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -19772,22 +19805,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19851,22 +19884,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19930,22 +19963,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -19967,9 +20000,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -20017,22 +20050,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20051,6 +20084,12 @@
         "start": "12:05",
         "end": "14:00",
         "image": "https://img.imbc.com/adams/Program/20266/134266534050317340_Big_C.png"
+      },
+      {
+        "title": "손태진의 트로트라디오",
+        "start": "14:10",
+        "end": "14:20",
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "배윤호, 이남미의 확깨는 라디오",
@@ -20103,22 +20142,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20140,9 +20179,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -20183,22 +20222,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20220,9 +20259,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -20263,22 +20302,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20297,6 +20336,12 @@
         "start": "12:05",
         "end": "14:00",
         "image": "https://img.imbc.com/adams/Program/20266/134266534050317340_Big_C.png"
+      },
+      {
+        "title": "손태진의 트로트라디오",
+        "start": "14:10",
+        "end": "14:20",
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "배윤호, 이남미의 확깨는 라디오",
@@ -20345,10 +20390,10 @@
   "울산MBC FM4U": {
     "friday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -20405,18 +20450,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -20473,18 +20518,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "sunday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -20541,18 +20586,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "weekday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -20609,10 +20654,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ]
   },
@@ -20625,16 +20670,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
+      },
+      {
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "달구벌만평",
@@ -20665,6 +20716,12 @@
         "start": "12:05",
         "end": "14:00",
         "image": "https://img.imbc.com/adams/Program/20266/134266534050317340_Big_C.png"
+      },
+      {
+        "title": "손태진의 트로트라디오",
+        "start": "14:10",
+        "end": "14:20",
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "즐거운 오후2시",
@@ -20711,22 +20768,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20748,9 +20805,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -20791,22 +20848,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -20828,9 +20885,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -20871,16 +20928,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
+      },
+      {
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "달구벌만평",
@@ -20911,6 +20974,12 @@
         "start": "12:05",
         "end": "14:00",
         "image": "https://img.imbc.com/adams/Program/20266/134266534050317340_Big_C.png"
+      },
+      {
+        "title": "손태진의 트로트라디오",
+        "start": "14:10",
+        "end": "14:20",
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "즐거운 오후2시",
@@ -20953,10 +21022,10 @@
   "안동MBC FM4U": {
     "friday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21012,18 +21081,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21079,18 +21148,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "sunday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21146,18 +21215,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "weekday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21213,10 +21282,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ]
   },
@@ -21229,22 +21298,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -21272,9 +21341,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -21333,22 +21402,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -21376,9 +21445,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -21419,22 +21488,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -21462,9 +21531,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -21505,22 +21574,22 @@
         "image": "https://img.imbc.com/adams/Program/202611/134394413350557894.jpg"
       },
       {
-        "title": "아침&뉴스, 류수민입니다",
-        "start": "06:15",
+        "title": "김경일의 물음표",
+        "start": "06:05",
         "end": "07:00",
-        "image": "https://img.imbc.com/adams/Program/202511/134068786584519045_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20267/134273364422602814_Big_C.png"
       },
       {
         "title": "김종배의 시선집중",
         "start": "07:05",
-        "end": "08:30",
-        "image": "https://img.imbc.com/adams/Program/20227/133017128834888391_Big_C.png"
+        "end": "08:00",
+        "image": "https://img.imbc.com/adams/Program/20227/133017129433196592_Big_C.png"
       },
       {
-        "title": "이진우의 손에 잡히는 경제",
-        "start": "08:30",
+        "title": "권용주, 강다솜의 차카차카",
+        "start": "08:05",
         "end": "09:00",
-        "image": "https://img.imbc.com/adams/Program/20231/133182578836314707_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20261/134118026975857047_Big_C.png"
       },
       {
         "title": "여성시대 양희은, 김일중입니다",
@@ -21548,9 +21617,9 @@
       },
       {
         "title": "손태진의 트로트라디오",
-        "start": "14:20",
+        "start": "14:10",
         "end": "16:00",
-        "image": "https://img.imbc.com/adams/Program/20246/133617635530291247_Big_C.png"
+        "image": "https://img.imbc.com/adams/Program/20268/134323499322779164.jpg"
       },
       {
         "title": "정선희, 문천식의 지금은 라디오시대",
@@ -21605,10 +21674,10 @@
   "전주MBC FM4U": {
     "friday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21665,18 +21734,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "saturday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21733,18 +21802,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "sunday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21807,18 +21876,18 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ],
     "weekday": [
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start": "00:00",
         "end": "01:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430784890538039.jpg"
+        "image": "https://img.imbc.com/adams/Program/202612/134416829757172465_Big_C.png"
       },
       {
         "title": "세상을 여는 아침, 이영은입니다",
@@ -21875,10 +21944,10 @@
         "image": "https://img.imbc.com/adams/Program/20205/132336308707614628_Big_C.png"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start": "22:00",
         "end": "00:00",
-        "image": "https://img.imbc.com/adams/Program/202612/134430783217928045.jpg"
+        "image": "https://img.imbc.com/adams/Program/20252/133837138148346004_Big_C.png"
       }
     ]
   },
@@ -22444,38 +22513,27 @@
         "end": "02:00"
       },
       {
-        "title": "釜山华语知音 (재)",
+        "title": "Hello, Vietnam (재)",
         "start": "02:00",
         "end": "03:00",
-        "image": "https://www.befm.or.kr/fileupload/program/QcYADPdo4qcrzAySSFA.jpg"
+        "image": "https://www.befm.or.kr/fileupload/program/DseCie2Z38f2Kn29ME.jpg"
       },
       {
         "title": "K-POPPIN' (재)",
         "start": "03:00",
-        "end": "05:00"
+        "end": "04:00"
       },
       {
-        "title": "All-Star English (재)",
-        "start": "05:00",
-        "end": "05:55",
-        "image": "https://www.befm.or.kr/fileupload/program/BdQsrwe7kQ9kPj6k8lO.jpg"
-      },
-      {
-        "title": "재난사전예방프로그램",
-        "start": "05:55",
+        "title": "Cine Concerto (재)",
+        "start": "04:00",
         "end": "06:00",
-        "image": "https://www.befm.or.kr/fileupload/program/mlA6S8yLQbKDeaIDbT.jpg"
+        "image": "https://www.befm.or.kr/fileupload/program/IGC1Gz1bzr32DSwBP.jpg"
       },
       {
-        "title": "All-Star English (재)",
+        "title": "News Rewind (재)",
         "start": "06:00",
-        "end": "06:55",
-        "image": "https://www.befm.or.kr/fileupload/program/BdQsrwe7kQ9kPj6k8lO.jpg"
-      },
-      {
-        "title": "English Bite",
-        "start": "06:55",
-        "end": "07:00"
+        "end": "07:00",
+        "image": "https://www.befm.or.kr/fileupload/program/7LACkPxcwOQlbflbTF9.jpg"
       },
       {
         "title": "Morning Wave In Busan",
@@ -23075,12 +23133,12 @@
         "end": "10:00"
       },
       {
-        "title": "세상에 이런 JOB이",
+        "title": "[특집]밤섬, 마포를 품다 (재)",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "슬기로운AI라이프",
+        "title": "BGM",
         "start": "11:00",
         "end": "12:00"
       },
@@ -23095,7 +23153,7 @@
         "end": "15:00"
       },
       {
-        "title": "타인의 취향",
+        "title": "아스카의 동심연구소 (재)",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23115,27 +23173,22 @@
         "end": "19:00"
       },
       {
-        "title": "왁자지껄0020 [숙명여대 눈설미]",
+        "title": "왁자지껄0020 [중앙대 청춘양]",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "마음의 밑줄",
+        "title": "스틸얼라이브",
         "start": "20:00",
-        "end": "21:00"
-      },
-      {
-        "title": "이대원의 마스스테이션",
-        "start": "21:00",
         "end": "22:00"
       },
       {
-        "title": "BGM",
+        "title": "한일뮤직다방",
         "start": "22:00",
         "end": "23:00"
       },
       {
-        "title": "뮤직홈 [체셔의 밤 라디오]",
+        "title": "뮤직홈 [웅바이의 인디아카이브]",
         "start": "23:00",
         "end": "00:00"
       }
@@ -23355,32 +23408,27 @@
         "end": "08:00"
       },
       {
-        "title": "펫케어라이프",
-        "start": "08:00",
-        "end": "08:30"
-      },
-      {
         "title": "935음악감상",
-        "start": "08:30",
+        "start": "08:00",
         "end": "09:00"
       },
       {
-        "title": "도란도란 마을이야기",
+        "title": "낭만무지개 / K2K 라디오, 한국과 키르기스스탄",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "132 라디오 / 거시기프로젝트 (재)",
+        "title": "스포츠 전북",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "935음악감상",
+        "title": "라디오 책갈피",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "오늘은 놀자 (재)",
+        "title": "오늘은 놀자",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23390,42 +23438,37 @@
         "end": "14:00"
       },
       {
-        "title": "우리의 이야기 / 청춘 기록 프로젝트",
+        "title": "허니의 너영나드",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "다정한 테라스",
+        "title": "시와 소리의 뜨락 / 김해FM 재전송",
         "start": "15:00",
         "end": "16:00"
       },
       {
-        "title": "우리동네 안테나",
+        "title": "우리말 톡!톡! / 책함시",
         "start": "16:00",
-        "end": "16:30"
-      },
-      {
-        "title": "지구로운 채식생활",
-        "start": "16:30",
         "end": "17:00"
       },
       {
-        "title": "스포츠 전북 (재)",
+        "title": "935음악감상",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "소리 문화 콘텐츠 쇼 (재)",
+        "title": "소리 문화 콘텐츠 쇼",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "별이의 무중력 라디오",
+        "title": "걸어서 마음속으로 / 라이딩스타",
         "start": "19:00",
         "end": "20:00"
       },
       {
-        "title": "한밤의 음악제",
+        "title": "해랑길 낯설게 걷기",
         "start": "20:00",
         "end": "21:00"
       },
@@ -23595,7 +23638,7 @@
     ],
     "weekday": [
       {
-        "title": "라디오 속 동행(재) · 내 멋대로 해라 · 고랑이랑",
+        "title": "라디오 속 동행(재) · 인디가 윈디 · 페미니스트의 책장",
         "start": "07:00",
         "end": "08:00"
       },
@@ -23605,22 +23648,22 @@
         "end": "09:00"
       },
       {
-        "title": "나의플레이 리스트",
+        "title": "최신가요",
         "start": "09:00",
         "end": "10:00"
       },
       {
-        "title": "라디오의 재발견 · 환상서점",
+        "title": "라디오의 재발견 · 매일이 선물입니다",
         "start": "10:00",
         "end": "11:00"
       },
       {
-        "title": "공동체 희망 릴레이 · 정인호담",
+        "title": "공동체 희망 릴레이 · 우리는 마을에 산다(생)",
         "start": "11:00",
         "end": "12:00"
       },
       {
-        "title": "라디오 속 동행 · 브라보 마이 라이프",
+        "title": "라디오 속 동행 · 갓난어른 · 구름처럼 강물처럼",
         "start": "12:00",
         "end": "13:00"
       },
@@ -23630,12 +23673,12 @@
         "end": "14:00"
       },
       {
-        "title": "클레어의 클래식클라스",
+        "title": "뮤지컬+OST",
         "start": "14:00",
         "end": "15:00"
       },
       {
-        "title": "라디오의 재발견(재) · 환상서점",
+        "title": "라디오의 재발견(재) · 매일이 선물입니다",
         "start": "15:00",
         "end": "16:00"
       },
@@ -23645,22 +23688,22 @@
         "end": "17:00"
       },
       {
-        "title": "재즈",
+        "title": "팝송",
         "start": "17:00",
         "end": "18:00"
       },
       {
-        "title": "공동체 희망 릴레이(재) · 정인호담",
+        "title": "공동체 희망 릴레이(재) · 우리는 마을에 산다",
         "start": "18:00",
         "end": "19:00"
       },
       {
-        "title": "나도DJ · 나의 플레이 리스트",
+        "title": "나도DJ · 위함의 글",
         "start": "19:00",
         "end": "21:00"
       },
       {
-        "title": "이주노동자 방송 (방글라데시)",
+        "title": "이주노동자 방송 (몽골)",
         "start": "21:00",
         "end": "23:00"
       }
@@ -23750,13 +23793,13 @@
         "title": "힘찬 라디오",
         "start": "08:00",
         "end": "08:45",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202608/4b196afa-dbbe-4a64-b17a-9d392b4d4560.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/cfb28ff5-0946-4ded-9fc7-2ff0846c2cb8.png"
       },
       {
         "title": "날마다 살아나는 큐티",
         "start": "08:45",
         "end": "09:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202608/4b196afa-dbbe-4a64-b17a-9d392b4d4560.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/cfb28ff5-0946-4ded-9fc7-2ff0846c2cb8.png"
       },
       {
         "title": "사랑의 뜰안",
@@ -23765,7 +23808,7 @@
         "image": "https://seoul.febc.net/fileupload/ogImage/202604/b8aa6346-fb69-4aca-8157-3094f98de443.jpg"
       },
       {
-        "title": "내가 매일 기쁘게",
+        "title": "찬양과 함께",
         "start": "09:10",
         "end": "09:20",
         "image": "https://seoul.febc.net/fileupload/ogImage/202604/b8aa6346-fb69-4aca-8157-3094f98de443.jpg"
@@ -23846,7 +23889,7 @@
         "title": "오후의 열린 광장",
         "start": "15:00",
         "end": "16:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202610/6cffb7dd-ecd8-4f67-98f3-d6ded600cf9f.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202701/8c104d45-91ac-47ae-9055-67f4d742d8f1.jpg"
       },
       {
         "title": "진리의 등대",
@@ -23864,13 +23907,13 @@
         "title": "같이 걸어가기",
         "start": "17:00",
         "end": "17:45",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202511/4ed0bb6e-6207-457a-8b92-fb88d2efb9be.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/5048705e-cf46-4ccb-b7d5-8a2ae83967fa.jpg"
       },
       {
-        "title": "은혜의 단비",
+        "title": "찬양과 함께",
         "start": "17:45",
         "end": "18:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202511/4ed0bb6e-6207-457a-8b92-fb88d2efb9be.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202612/5048705e-cf46-4ccb-b7d5-8a2ae83967fa.jpg"
       },
       {
         "title": "성경의 무림고수를 찾아서",
@@ -23909,7 +23952,7 @@
         "image": "https://seoul.febc.net/fileupload/ogImage/202408/3a45768d-6732-4fbc-a204-948c66e9f1e6.png"
       },
       {
-        "title": "찬양BGM",
+        "title": "찬양과 함께",
         "start": "21:30",
         "end": "21:50",
         "image": "https://seoul.febc.net/fileupload/ogImage/202408/3a45768d-6732-4fbc-a204-948c66e9f1e6.png"
@@ -23924,7 +23967,7 @@
         "title": "오늘의 은혜, 내일의 소망",
         "start": "22:00",
         "end": "23:00",
-        "image": "https://seoul.febc.net/fileupload/ogImage/202610/f644af92-5dc2-4180-b8f5-1a70492ba6c0.jpg"
+        "image": "https://seoul.febc.net/fileupload/ogImage/202701/a6bfbcf2-54c6-48d2-883e-0633ffa4c21a.jpg"
       },
       {
         "title": "김도현의 샬롬나잇",
